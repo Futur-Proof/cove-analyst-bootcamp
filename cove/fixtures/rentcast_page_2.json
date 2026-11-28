@@ -1,0 +1,2590 @@
+[
+ {
+  "id": "RC-00101",
+  "formattedAddress": "3837 NW 54 Ave, Boca Raton, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33125",
+  "latitude": 25.82445,
+  "longitude": -80.302741,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2191,
+  "price": 4350,
+  "status": "Active",
+  "daysOnMarket": 11,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 4",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Avanti Way"
+  },
+  "mlsNumber": "A11049591",
+  "photos": []
+ },
+ {
+  "id": "RC-00102",
+  "formattedAddress": "3874 SE 67 Ter, Hollywood, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33142",
+  "latitude": 25.780325,
+  "longitude": -80.469796,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "price": 3650,
+  "status": "Active",
+  "daysOnMarket": 68,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 5",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Avanti Way"
+  },
+  "mlsNumber": "A11050082",
+  "photos": []
+ },
+ {
+  "id": "RC-00103",
+  "formattedAddress": "3911 NE 80 Ct, Hialeah, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33159",
+  "latitude": 25.69804,
+  "longitude": -80.175823,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1829,
+  "price": 3850,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 6",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "BHHS EWM Realty"
+  },
+  "mlsNumber": "A11050573",
+  "photos": []
+ },
+ {
+  "id": "RC-00104",
+  "formattedAddress": "3948 SW 93 Dr, Miami Gardens, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33176",
+  "latitude": 26.057922,
+  "longitude": -80.450685,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2245,
+  "price": 4775,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 7",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11051064",
+  "photos": []
+ },
+ {
+  "id": "RC-00105",
+  "formattedAddress": "3985 NW 106 St, Coral Gables, FL",
+  "city": "Hialeah",
+  "state": "FL",
+  "zipCode": "33193",
+  "latitude": 26.191384,
+  "longitude": -80.2253,
+  "propertyType": "Townhome",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 2696,
+  "price": 5725,
+  "status": "Active",
+  "daysOnMarket": 4,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 8",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Cervera Real Estate"
+  },
+  "mlsNumber": "A11051555",
+  "photos": []
+ },
+ {
+  "id": "RC-00106",
+  "formattedAddress": "4022 SE 119 Ave, Aventura, FL",
+  "city": "Coral Gables",
+  "state": "FL",
+  "zipCode": "33011",
+  "latitude": 25.962293,
+  "longitude": -80.22286,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1908,
+  "price": 4000,
+  "status": "Active",
+  "daysOnMarket": 3,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 9",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11052046",
+  "photos": []
+ },
+ {
+  "id": "RC-00107",
+  "formattedAddress": "4059 NE 132 Ter, Doral, FL",
+  "city": "Homestead",
+  "state": "FL",
+  "zipCode": "33028",
+  "latitude": 25.560305,
+  "longitude": -80.146809,
+  "propertyType": "Townhome",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1457,
+  "price": 2575,
+  "status": "Active",
+  "daysOnMarket": 157,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 10",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11052537",
+  "photos": []
+ },
+ {
+  "id": "RC-00108",
+  "formattedAddress": "4096 SW 145 Ct, Hialeah, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33045",
+  "latitude": 26.343307,
+  "longitude": -80.216601,
+  "propertyType": "Townhome",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 2767,
+  "price": 5300,
+  "status": "Active",
+  "daysOnMarket": 48,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 11",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11053028",
+  "photos": []
+ },
+ {
+  "id": "RC-00109",
+  "formattedAddress": "4133 NW 158 Dr, Hialeah, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33062",
+  "latitude": 25.618545,
+  "longitude": -80.223082,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2268,
+  "price": 3600,
+  "status": "Active",
+  "daysOnMarket": 3,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 12",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11053519",
+  "photos": []
+ },
+ {
+  "id": "RC-00110",
+  "formattedAddress": "4170 SE 171 St, Boca Raton, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33079",
+  "latitude": 26.096387,
+  "longitude": -80.163796,
+  "propertyType": "Townhome",
+  "bedrooms": null,
+  "bathrooms": 2.0,
+  "squareFootage": 1510,
+  "price": 3025,
+  "status": "Active",
+  "daysOnMarket": 174,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 13",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "BHHS EWM Realty"
+  },
+  "mlsNumber": "A11054010",
+  "photos": []
+ },
+ {
+  "id": "RC-00111",
+  "formattedAddress": "4207 NE 4 Ave, Coral Gables, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33096",
+  "latitude": 26.020453,
+  "longitude": -80.48997,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1791,
+  "price": 3600,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 14",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11054501",
+  "photos": []
+ },
+ {
+  "id": "RC-00112",
+  "formattedAddress": "4244 SW 17 Ter, Miami Gardens, FL",
+  "city": "Hollywood",
+  "state": "FL",
+  "zipCode": "33113",
+  "latitude": 25.593975,
+  "longitude": -80.219232,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2027,
+  "price": 3750,
+  "status": "Active",
+  "daysOnMarket": 30,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 15",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11054992",
+  "photos": []
+ },
+ {
+  "id": "RC-00113",
+  "formattedAddress": "4281 NW 30 Ct, Boca Raton, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33130",
+  "latitude": 25.781855,
+  "longitude": -80.381092,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2185,
+  "price": 4475,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 16",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11055483",
+  "photos": []
+ },
+ {
+  "id": "RC-00114",
+  "formattedAddress": "4318 SE 43 Dr, Cutler Bay, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33147",
+  "latitude": 25.868209,
+  "longitude": -80.425705,
+  "propertyType": "Townhome",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 2570,
+  "price": 5425,
+  "status": "Active",
+  "daysOnMarket": 60,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 17",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11055974",
+  "photos": []
+ },
+ {
+  "id": "RC-00115",
+  "formattedAddress": "4355 NE 56 St, Hialeah, FL",
+  "city": "Miami",
+  "state": "FL",
+  "zipCode": "33164",
+  "latitude": 25.982008,
+  "longitude": -80.20444,
+  "propertyType": "Condo",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1888,
+  "price": 3475,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 18",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11056465",
+  "photos": []
+ },
+ {
+  "id": "RC-00116",
+  "formattedAddress": "4392 SW 69 Ave, Hollywood, FL",
+  "city": "Cutler Bay",
+  "state": "FL",
+  "zipCode": "33181",
+  "latitude": 25.693913,
+  "longitude": -80.36488,
+  "propertyType": "Townhome",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1814,
+  "price": null,
+  "status": "Active",
+  "daysOnMarket": 74,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 19",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Avanti Way"
+  },
+  "mlsNumber": "A11056956",
+  "photos": []
+ },
+ {
+  "id": "RC-00117",
+  "formattedAddress": "4429 NW 82 Ter, Aventura, FL",
+  "city": "Hialeah",
+  "state": "FL",
+  "zipCode": "33198",
+  "latitude": 26.104667,
+  "longitude": -80.296381,
+  "propertyType": "Townhome",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2292,
+  "price": 4075,
+  "status": "Active",
+  "daysOnMarket": 128,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 20",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11057447",
+  "photos": []
+ },
+ {
+  "id": "RC-00118",
+  "formattedAddress": "4466 SE 95 Ct, Kendall, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33016",
+  "latitude": 25.449906,
+  "longitude": -80.21386,
+  "propertyType": "Townhome",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2519,
+  "price": 4200,
+  "status": "Active",
+  "daysOnMarket": 142,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 21",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11057938",
+  "photos": []
+ },
+ {
+  "id": "RC-00119",
+  "formattedAddress": "4503 NE 108 Dr, Hialeah, FL",
+  "city": "Cutler Bay",
+  "state": "FL",
+  "zipCode": "33033",
+  "latitude": 25.414466,
+  "longitude": -80.382834,
+  "propertyType": "House",
+  "bedrooms": 6,
+  "bathrooms": 3.0,
+  "price": 5975,
+  "status": "Active",
+  "daysOnMarket": 155,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 22",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11058429",
+  "photos": []
+ },
+ {
+  "id": "RC-00120",
+  "formattedAddress": "4540 SW 121 St, Miami Gardens, FL",
+  "city": "Coral Gables",
+  "state": "FL",
+  "zipCode": "33050",
+  "latitude": 25.760476,
+  "longitude": -80.116632,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2640,
+  "price": 4375,
+  "status": "Inactive",
+  "daysOnMarket": 139,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 23",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11058920",
+  "photos": []
+ },
+ {
+  "id": "RC-00121",
+  "formattedAddress": "4577 NW 134 Ave, Homestead, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33067",
+  "latitude": 25.622137,
+  "longitude": -80.101859,
+  "propertyType": "House",
+  "bedrooms": null,
+  "bathrooms": 2.0,
+  "squareFootage": 2184,
+  "price": 4025,
+  "status": "Active",
+  "daysOnMarket": 87,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 24",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Cervera Real Estate"
+  },
+  "mlsNumber": "A11059411",
+  "photos": []
+ },
+ {
+  "id": "RC-00122",
+  "formattedAddress": "4614 SE 147 Ter, Hialeah, FL",
+  "city": "Hialeah",
+  "state": "FL",
+  "zipCode": "33084",
+  "latitude": 25.990871,
+  "longitude": -80.427185,
+  "propertyType": "House",
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "squareFootage": 1498,
+  "price": 2450,
+  "status": "Active",
+  "daysOnMarket": 3,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 25",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11059902",
+  "photos": []
+ },
+ {
+  "id": "RC-00123",
+  "formattedAddress": "4651 NE 160 Ct, Hialeah, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": " 33101 ",
+  "latitude": 25.444355,
+  "longitude": -80.114576,
+  "propertyType": "Townhome",
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "squareFootage": 1390,
+  "price": 2250,
+  "status": "Active",
+  "daysOnMarket": 72,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 26",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11060393",
+  "photos": []
+ },
+ {
+  "id": "RC-00124",
+  "formattedAddress": "4688 SW 173 Dr, Homestead, FL",
+  "city": "Hialeah",
+  "state": "FL",
+  "zipCode": "33118",
+  "latitude": 25.634249,
+  "longitude": -80.408578,
+  "propertyType": "Townhome",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 2586,
+  "price": 4950,
+  "status": "Inactive",
+  "daysOnMarket": 135,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 27",
+   "email": null
+  },
+  "listingOffice": null,
+  "mlsNumber": "A11060884",
+  "photos": []
+ },
+ {
+  "id": "RC-00125",
+  "formattedAddress": "4725 NW 6 St, Hollywood, FL",
+  "city": "Hialeah",
+  "state": "FL",
+  "zipCode": "33135",
+  "latitude": 26.152369,
+  "longitude": -80.209156,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2327,
+  "price": 4650,
+  "status": "Active",
+  "daysOnMarket": 14,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 28",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11061375",
+  "photos": []
+ },
+ {
+  "id": "RC-00126",
+  "formattedAddress": "4762 SE 19 Ave, Doral, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33152",
+  "latitude": 26.130776,
+  "longitude": -80.229096,
+  "propertyType": "Townhome",
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "squareFootage": 1248,
+  "price": 1850,
+  "status": "Active",
+  "daysOnMarket": 14,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 29",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11061866",
+  "photos": []
+ },
+ {
+  "id": "RC-00127",
+  "formattedAddress": "4799 NE 32 Ter, Doral, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33169",
+  "latitude": 26.069426,
+  "longitude": -80.257954,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2288,
+  "price": 4100,
+  "status": "Active",
+  "daysOnMarket": 48,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 30",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11062357",
+  "photos": []
+ },
+ {
+  "id": "RC-00128",
+  "formattedAddress": "4836 SW 45 Ct, Coral Gables, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33186",
+  "latitude": 26.124072,
+  "longitude": -80.05996,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1792,
+  "price": 3525,
+  "status": "Active",
+  "daysOnMarket": 34,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 31",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Avanti Way"
+  },
+  "mlsNumber": "A11062848",
+  "photos": []
+ },
+ {
+  "id": "RC-00129",
+  "formattedAddress": "4873 NW 58 Dr, Doral, FL",
+  "city": "Cutler Bay",
+  "state": "FL",
+  "zipCode": "33004",
+  "latitude": 25.647546,
+  "longitude": -80.075259,
+  "propertyType": "Townhome",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2321,
+  "price": 4825,
+  "status": "Active",
+  "daysOnMarket": 168,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 32",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11063339",
+  "photos": []
+ },
+ {
+  "id": "RC-00130",
+  "formattedAddress": "4910 SE 71 St, Aventura, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33021",
+  "latitude": 25.933192,
+  "longitude": -80.452949,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1953,
+  "price": 3350,
+  "status": "Active",
+  "daysOnMarket": 72,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 33",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "BHHS EWM Realty"
+  },
+  "mlsNumber": "A11063830",
+  "photos": []
+ },
+ {
+  "id": "RC-00131",
+  "formattedAddress": "4947 NE 84 Ave, Miami, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33038",
+  "latitude": 25.595811,
+  "longitude": -80.381562,
+  "propertyType": "Townhome",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 3020,
+  "price": 5575,
+  "status": "Active",
+  "daysOnMarket": 32,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 34",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "BHHS EWM Realty"
+  },
+  "mlsNumber": "A11064321",
+  "photos": []
+ },
+ {
+  "id": "RC-00132",
+  "formattedAddress": "4984 SW 97 Ter, Cutler Bay, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33055",
+  "latitude": 26.116752,
+  "longitude": -80.161155,
+  "propertyType": "House",
+  "bedrooms": null,
+  "bathrooms": 3.0,
+  "squareFootage": 3283,
+  "price": 6300,
+  "status": "Active",
+  "daysOnMarket": 160,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 35",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11064812",
+  "photos": []
+ },
+ {
+  "id": "RC-00133",
+  "formattedAddress": "5021 NW 110 Ct, Brickell, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33072",
+  "latitude": 25.561073,
+  "longitude": -80.302541,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2176,
+  "price": 4050,
+  "status": "Active",
+  "daysOnMarket": 36,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 36",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11065303",
+  "photos": []
+ },
+ {
+  "id": "RC-00134",
+  "formattedAddress": "5058 SE 123 Dr, Coral Gables, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33089",
+  "latitude": 25.686432,
+  "longitude": -80.183575,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2211,
+  "price": 3850,
+  "status": "Active",
+  "daysOnMarket": 87,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 37",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11065794",
+  "photos": []
+ },
+ {
+  "id": "RC-00135",
+  "formattedAddress": "5095 NE 136 St, Hollywood, FL",
+  "city": "Coral Gables",
+  "state": "FL",
+  "zipCode": "33106",
+  "latitude": 25.711671,
+  "longitude": -80.414827,
+  "propertyType": "House",
+  "bedrooms": 6,
+  "bathrooms": 3.0,
+  "squareFootage": 3447,
+  "price": 6375,
+  "status": "Active",
+  "daysOnMarket": 65,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 38",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11066285",
+  "photos": []
+ },
+ {
+  "id": "RC-00136",
+  "formattedAddress": "5132 SW 149 Ave, Hollywood, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33123",
+  "latitude": 26.096628,
+  "longitude": -80.304285,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "price": 3025,
+  "status": "Active",
+  "daysOnMarket": 6,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 39",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11066776",
+  "photos": []
+ },
+ {
+  "id": "RC-00137",
+  "formattedAddress": "5169 NW 162 Ter, Homestead, FL",
+  "city": "Homestead",
+  "state": "FL",
+  "zipCode": "33140",
+  "latitude": 26.058767,
+  "longitude": -80.274781,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2106,
+  "price": 4050,
+  "status": "Active",
+  "daysOnMarket": 38,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 40",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11067267",
+  "photos": []
+ },
+ {
+  "id": "RC-00138",
+  "formattedAddress": "5206 SE 175 Ct, Homestead, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33157",
+  "latitude": 25.945279,
+  "longitude": -80.162905,
+  "propertyType": "Condo",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1610,
+  "price": 3100,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 41",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Cervera Real Estate"
+  },
+  "mlsNumber": "A11067758",
+  "photos": []
+ },
+ {
+  "id": "RC-00139",
+  "formattedAddress": "5243 NE 8 Dr, Homestead, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33174",
+  "latitude": 25.646818,
+  "longitude": -80.184707,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2627,
+  "price": 4700,
+  "status": "Active",
+  "daysOnMarket": 74,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 42",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "BHHS EWM Realty"
+  },
+  "mlsNumber": "A11068249",
+  "photos": []
+ },
+ {
+  "id": "RC-00140",
+  "formattedAddress": "5280 SW 21 St, Aventura, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33191",
+  "latitude": 25.418674,
+  "longitude": -80.113658,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2439,
+  "price": 4650,
+  "status": "Active",
+  "daysOnMarket": 11,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 43",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11068740",
+  "photos": []
+ },
+ {
+  "id": "RC-00141",
+  "formattedAddress": "5317 NW 34 Ave, Hialeah, FL",
+  "city": "Miami",
+  "state": "FL",
+  "zipCode": "33009",
+  "latitude": 25.638662,
+  "longitude": -80.401953,
+  "propertyType": "House",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 2928,
+  "price": 5200,
+  "status": "Inactive",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 44",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11069231",
+  "photos": []
+ },
+ {
+  "id": "RC-00142",
+  "formattedAddress": "5354 SE 47 Ter, Coral Gables, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33026",
+  "latitude": 25.851949,
+  "longitude": -80.492752,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2186,
+  "price": 3350,
+  "status": "Active",
+  "daysOnMarket": 59,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 45",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11069722",
+  "photos": []
+ },
+ {
+  "id": "RC-00143",
+  "formattedAddress": "5391 NE 60 Ct, Hollywood, FL",
+  "city": "Homestead",
+  "state": "FL",
+  "zipCode": "33043",
+  "latitude": 25.888102,
+  "longitude": -80.080289,
+  "propertyType": "Townhome",
+  "bedrooms": null,
+  "bathrooms": 2.0,
+  "squareFootage": 2154,
+  "price": 4125,
+  "status": "Active",
+  "daysOnMarket": 7,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 46",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11070213",
+  "photos": []
+ },
+ {
+  "id": "RC-00144",
+  "formattedAddress": "5428 SW 73 Dr, Homestead, FL",
+  "city": "Homestead",
+  "state": "FL",
+  "zipCode": "33060",
+  "latitude": 25.997137,
+  "longitude": -80.196302,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1690,
+  "price": 2775,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 47",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11070704",
+  "photos": []
+ },
+ {
+  "id": "RC-00145",
+  "formattedAddress": "5465 NW 86 St, Homestead, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33077",
+  "latitude": 25.601412,
+  "longitude": -80.441815,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2568,
+  "price": null,
+  "status": "Active",
+  "daysOnMarket": 50,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 48",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11071195",
+  "photos": []
+ },
+ {
+  "id": "RC-00146",
+  "formattedAddress": "5502 SE 99 Ave, Doral, FL",
+  "city": "Boca Raton",
+  "state": "FL",
+  "zipCode": "33094",
+  "latitude": 26.006857,
+  "longitude": -80.131567,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2198,
+  "price": 3775,
+  "status": "Active",
+  "daysOnMarket": 9,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 49",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11071686",
+  "photos": []
+ },
+ {
+  "id": "RC-00147",
+  "formattedAddress": "5539 NE 112 Ter, Doral, FL",
+  "city": "Coral Gables",
+  "state": "FL",
+  "zipCode": "33111",
+  "latitude": 25.654053,
+  "longitude": -80.330733,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2306,
+  "price": 4675,
+  "status": "Active",
+  "daysOnMarket": 109,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 50",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11072177",
+  "photos": []
+ },
+ {
+  "id": "RC-00148",
+  "formattedAddress": "5576 SW 125 Ct, Coral Gables, FL",
+  "city": "Boca Raton",
+  "state": "FL",
+  "zipCode": "33128",
+  "latitude": 25.686729,
+  "longitude": -80.284202,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2004,
+  "price": 3975,
+  "status": "Active",
+  "daysOnMarket": 114,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 51",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11072668",
+  "photos": []
+ },
+ {
+  "id": "RC-00149",
+  "formattedAddress": "5613 NW 138 Dr, Miami Gardens, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33145",
+  "latitude": 26.144837,
+  "longitude": -80.436819,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1815,
+  "price": 2725,
+  "status": "Active",
+  "daysOnMarket": 26,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 52",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11073159",
+  "photos": []
+ },
+ {
+  "id": "RC-00150",
+  "formattedAddress": "5650 SE 151 St, Kendall, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33162",
+  "latitude": 25.496436,
+  "longitude": -80.43577,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2296,
+  "price": 4275,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 53",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11073650",
+  "photos": []
+ },
+ {
+  "id": "RC-00151",
+  "formattedAddress": "5687 NE 164 Ave, Hollywood, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33179",
+  "latitude": 26.246579,
+  "longitude": -80.226235,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2570,
+  "price": 4275,
+  "status": "Active",
+  "daysOnMarket": 29,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 54",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11074141",
+  "photos": []
+ },
+ {
+  "id": "RC-00152",
+  "formattedAddress": "5724 SW 177 Ter, Coral Gables, FL",
+  "city": "Cutler Bay",
+  "state": "FL",
+  "zipCode": "33196",
+  "latitude": 25.474684,
+  "longitude": -80.122324,
+  "propertyType": "Townhome",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2515,
+  "price": 4825,
+  "status": "Active",
+  "daysOnMarket": 7,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 55",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11074632",
+  "photos": []
+ },
+ {
+  "id": "RC-00153",
+  "formattedAddress": "5761 NW 10 Ct, Cutler Bay, FL",
+  "city": "Miami",
+  "state": "FL",
+  "zipCode": "33014",
+  "latitude": 25.860152,
+  "longitude": -80.092541,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "price": 3475,
+  "status": "Active",
+  "daysOnMarket": 3,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 56",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11075123",
+  "photos": []
+ },
+ {
+  "id": "RC-00154",
+  "formattedAddress": "5798 SE 23 Dr, Aventura, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33031",
+  "latitude": 25.934441,
+  "longitude": -80.200615,
+  "propertyType": "House",
+  "bedrooms": null,
+  "bathrooms": 2.0,
+  "squareFootage": 2210,
+  "price": 4025,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 57",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "BHHS EWM Realty"
+  },
+  "mlsNumber": "A11075614",
+  "photos": []
+ },
+ {
+  "id": "RC-00155",
+  "formattedAddress": "5835 NE 36 St, Boca Raton, FL",
+  "city": "Boca Raton",
+  "state": "FL",
+  "zipCode": "33048",
+  "latitude": 25.427103,
+  "longitude": -80.225646,
+  "propertyType": "House",
+  "bedrooms": 6,
+  "bathrooms": 3.0,
+  "squareFootage": 3301,
+  "price": 6325,
+  "status": "Inactive",
+  "daysOnMarket": 5,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 58",
+   "email": null
+  },
+  "listingOffice": null,
+  "mlsNumber": "A11076105",
+  "photos": []
+ },
+ {
+  "id": "RC-00156",
+  "formattedAddress": "5872 SW 49 Ave, Hollywood, FL",
+  "city": "Miami",
+  "state": "FL",
+  "zipCode": "33065",
+  "latitude": 25.602694,
+  "longitude": -80.312984,
+  "propertyType": "Villa",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2243,
+  "price": 4175,
+  "status": "Active",
+  "daysOnMarket": 42,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 59",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11076596",
+  "photos": []
+ },
+ {
+  "id": "RC-00157",
+  "formattedAddress": "5909 NW 62 Ter, Kendall, FL",
+  "city": "Homestead",
+  "state": "FL",
+  "zipCode": "33082",
+  "latitude": 25.724858,
+  "longitude": -80.386793,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1816,
+  "price": 3950,
+  "status": "Active",
+  "daysOnMarket": 55,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 60",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11077087",
+  "photos": []
+ },
+ {
+  "id": "RC-00158",
+  "formattedAddress": "5946 SE 75 Ct, Cutler Bay, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33099",
+  "latitude": 26.326246,
+  "longitude": -80.205448,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2575,
+  "price": 4450,
+  "status": "Active",
+  "daysOnMarket": 45,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 61",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11077578",
+  "photos": []
+ },
+ {
+  "id": "RC-00159",
+  "formattedAddress": "5983 NE 88 Dr, Miami, FL",
+  "city": "Homestead",
+  "state": "FL",
+  "zipCode": "33116",
+  "latitude": 26.086543,
+  "longitude": -80.101479,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2452,
+  "price": 4200,
+  "status": "Active",
+  "daysOnMarket": 170,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 62",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11078069",
+  "photos": []
+ },
+ {
+  "id": "RC-00160",
+  "formattedAddress": "6020 SW 101 St, Miami Gardens, FL",
+  "city": "Boca Raton",
+  "state": "FL",
+  "zipCode": "33133",
+  "latitude": 25.457141,
+  "longitude": -80.274621,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1671,
+  "price": 2475,
+  "status": "Active",
+  "daysOnMarket": 121,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 63",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11078560",
+  "photos": []
+ },
+ {
+  "id": "RC-00161",
+  "formattedAddress": "6057 NW 114 Ave, Hialeah, FL",
+  "city": "Coral Gables",
+  "state": "FL",
+  "zipCode": "33150",
+  "latitude": 25.4375,
+  "longitude": -80.214884,
+  "propertyType": "Condo",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2492,
+  "price": 4700,
+  "status": "Active",
+  "daysOnMarket": 64,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 64",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11079051",
+  "photos": []
+ },
+ {
+  "id": "RC-00162",
+  "formattedAddress": "6094 SE 127 Ter, Miami, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33167",
+  "latitude": 26.228326,
+  "longitude": -80.437587,
+  "propertyType": "Townhome",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2334,
+  "price": 4450,
+  "status": "Active",
+  "daysOnMarket": 1,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 65",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11079542",
+  "photos": []
+ },
+ {
+  "id": "RC-00163",
+  "formattedAddress": "6131 NE 140 Ct, Boca Raton, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33184",
+  "latitude": 26.287166,
+  "longitude": -80.475422,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1683,
+  "price": 2475,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 66",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11080033",
+  "photos": []
+ },
+ {
+  "id": "RC-00164",
+  "formattedAddress": "6168 SW 153 Dr, Aventura, FL",
+  "city": "Hialeah",
+  "state": "FL",
+  "zipCode": " 33002 ",
+  "latitude": 25.413424,
+  "longitude": -80.325786,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2475,
+  "price": 4450,
+  "status": "Inactive",
+  "daysOnMarket": 87,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 67",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11080524",
+  "photos": []
+ },
+ {
+  "id": "RC-00165",
+  "formattedAddress": "6205 NW 166 St, Aventura, FL",
+  "city": "Coral Gables",
+  "state": "FL",
+  "zipCode": "33019",
+  "latitude": 26.250984,
+  "longitude": -80.217897,
+  "propertyType": "Townhome",
+  "bedrooms": null,
+  "bathrooms": 2.0,
+  "squareFootage": 2003,
+  "price": 3625,
+  "status": "Active",
+  "daysOnMarket": 1,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 68",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11081015",
+  "photos": []
+ },
+ {
+  "id": "RC-00166",
+  "formattedAddress": "6242 SE 179 Ave, Hollywood, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33036",
+  "latitude": 25.416888,
+  "longitude": -80.176292,
+  "propertyType": "House",
+  "bedrooms": 6,
+  "bathrooms": 3.0,
+  "squareFootage": 3081,
+  "price": 6500,
+  "status": "Active",
+  "daysOnMarket": 8,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 69",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11081506",
+  "photos": []
+ },
+ {
+  "id": "RC-00167",
+  "formattedAddress": "6279 NE 12 Ter, Hollywood, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33053",
+  "latitude": 26.121381,
+  "longitude": -80.368086,
+  "propertyType": "Townhome",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 2848,
+  "price": 5225,
+  "status": "Active",
+  "daysOnMarket": 100,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 70",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11081997",
+  "photos": []
+ },
+ {
+  "id": "RC-00168",
+  "formattedAddress": "6316 SW 25 Ct, Miami, FL",
+  "city": "Boca Raton",
+  "state": "FL",
+  "zipCode": "33070",
+  "latitude": 26.052307,
+  "longitude": -80.221799,
+  "propertyType": "House",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 2764,
+  "price": 4950,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 71",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Cervera Real Estate"
+  },
+  "mlsNumber": "A11082488",
+  "photos": []
+ },
+ {
+  "id": "RC-00169",
+  "formattedAddress": "6353 NW 38 Dr, Doral, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33087",
+  "latitude": 26.301322,
+  "longitude": -80.172505,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1634,
+  "price": 3225,
+  "status": "Active",
+  "daysOnMarket": 42,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 72",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11082979",
+  "photos": []
+ },
+ {
+  "id": "RC-00170",
+  "formattedAddress": "6390 SE 51 St, Aventura, FL",
+  "city": "Homestead",
+  "state": "FL",
+  "zipCode": "33104",
+  "latitude": 26.139189,
+  "longitude": -80.29626,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "price": 3850,
+  "status": "Active",
+  "daysOnMarket": 71,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 73",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11083470",
+  "photos": []
+ },
+ {
+  "id": "RC-00171",
+  "formattedAddress": "6427 NE 64 Ave, Miami Gardens, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33121",
+  "latitude": 26.22608,
+  "longitude": -80.173431,
+  "propertyType": "Townhome",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1797,
+  "price": 3325,
+  "status": "Active",
+  "daysOnMarket": 170,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 74",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11083961",
+  "photos": []
+ },
+ {
+  "id": "RC-00172",
+  "formattedAddress": "6464 SW 77 Ter, Boca Raton, FL",
+  "city": "Homestead",
+  "state": "FL",
+  "zipCode": "33138",
+  "latitude": 25.971693,
+  "longitude": -80.096748,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2193,
+  "price": 4150,
+  "status": "Active",
+  "daysOnMarket": 10,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 75",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11084452",
+  "photos": []
+ },
+ {
+  "id": "RC-00173",
+  "formattedAddress": "6501 NW 90 Ct, Miami, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33155",
+  "latitude": 26.191569,
+  "longitude": -80.134711,
+  "propertyType": "Villa",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2223,
+  "price": 3500,
+  "status": "Active",
+  "daysOnMarket": 4,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 76",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11084943",
+  "photos": []
+ },
+ {
+  "id": "RC-00174",
+  "formattedAddress": "6538 SE 103 Dr, Aventura, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33172",
+  "latitude": 25.90783,
+  "longitude": -80.257008,
+  "propertyType": "Villa",
+  "bedrooms": 6,
+  "bathrooms": 3.0,
+  "squareFootage": 3202,
+  "price": null,
+  "status": "Active",
+  "daysOnMarket": 54,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 77",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11085434",
+  "photos": []
+ },
+ {
+  "id": "RC-00175",
+  "formattedAddress": "6575 NE 116 St, Coral Gables, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33189",
+  "latitude": 25.957069,
+  "longitude": -80.495784,
+  "propertyType": "Townhome",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1982,
+  "price": 3300,
+  "status": "Active",
+  "daysOnMarket": 28,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 78",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11085925",
+  "photos": []
+ },
+ {
+  "id": "RC-00176",
+  "formattedAddress": "6612 SW 129 Ave, Cutler Bay, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33007",
+  "latitude": 26.240839,
+  "longitude": -80.265164,
+  "propertyType": "Townhome",
+  "bedrooms": null,
+  "bathrooms": 2.0,
+  "squareFootage": 2418,
+  "price": 4775,
+  "status": "Active",
+  "daysOnMarket": 9,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 79",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11086416",
+  "photos": []
+ },
+ {
+  "id": "RC-00177",
+  "formattedAddress": "6649 NW 142 Ter, Doral, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33024",
+  "latitude": 25.936209,
+  "longitude": -80.318879,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1658,
+  "price": 2525,
+  "status": "Active",
+  "daysOnMarket": 116,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 80",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11086907",
+  "photos": []
+ },
+ {
+  "id": "RC-00178",
+  "formattedAddress": "6686 SE 155 Ct, Boca Raton, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33041",
+  "latitude": 26.14798,
+  "longitude": -80.42973,
+  "propertyType": "House",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 2868,
+  "price": 5350,
+  "status": "Active",
+  "daysOnMarket": 135,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 81",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11087398",
+  "photos": []
+ },
+ {
+  "id": "RC-00179",
+  "formattedAddress": "6723 NE 168 Dr, Aventura, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33058",
+  "latitude": 25.938825,
+  "longitude": -80.382281,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2179,
+  "price": 3350,
+  "status": "Active",
+  "daysOnMarket": 7,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 82",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Avanti Way"
+  },
+  "mlsNumber": "A11087889",
+  "photos": []
+ },
+ {
+  "id": "RC-00180",
+  "formattedAddress": "6760 SW 1 St, Miami, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33075",
+  "latitude": 25.59094,
+  "longitude": -80.418669,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2221,
+  "price": 4825,
+  "status": "Active",
+  "daysOnMarket": 167,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 83",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "United Realty Group"
+  },
+  "mlsNumber": "A11088380",
+  "photos": []
+ },
+ {
+  "id": "RC-00181",
+  "formattedAddress": "6797 NW 14 Ave, Miami Gardens, FL",
+  "city": "Boca Raton",
+  "state": "FL",
+  "zipCode": "33092",
+  "latitude": 25.777527,
+  "longitude": -80.446038,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2269,
+  "price": 3900,
+  "status": "Active",
+  "daysOnMarket": 42,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 84",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Cervera Real Estate"
+  },
+  "mlsNumber": "A11088871",
+  "photos": []
+ },
+ {
+  "id": "RC-00182",
+  "formattedAddress": "6834 SE 27 Ter, Homestead, FL",
+  "city": "Hollywood",
+  "state": "FL",
+  "zipCode": "33109",
+  "latitude": 25.825926,
+  "longitude": -80.428122,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1882,
+  "price": 2525,
+  "status": "Inactive",
+  "daysOnMarket": 152,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 85",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11089362",
+  "photos": []
+ },
+ {
+  "id": "RC-00183",
+  "formattedAddress": "6871 NE 40 Ct, Cutler Bay, FL",
+  "city": "Miami",
+  "state": "FL",
+  "zipCode": "33126",
+  "latitude": 26.195357,
+  "longitude": -80.478831,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1793,
+  "price": 3300,
+  "status": "Active",
+  "daysOnMarket": 159,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 86",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Avanti Way"
+  },
+  "mlsNumber": "A11089853",
+  "photos": []
+ },
+ {
+  "id": "RC-00184",
+  "formattedAddress": "6908 SW 53 Dr, Boca Raton, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33143",
+  "latitude": 25.683853,
+  "longitude": -80.233841,
+  "propertyType": "Condo",
+  "bedrooms": 1,
+  "bathrooms": 1.0,
+  "squareFootage": 1388,
+  "price": 1750,
+  "status": "Active",
+  "daysOnMarket": 102,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 87",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Douglas Elliman"
+  },
+  "mlsNumber": "A11090344",
+  "photos": []
+ },
+ {
+  "id": "RC-00185",
+  "formattedAddress": "6945 NW 66 St, Hollywood, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33160",
+  "latitude": 25.626535,
+  "longitude": -80.435583,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2128,
+  "price": 3600,
+  "status": "Active",
+  "daysOnMarket": 25,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 88",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11090835",
+  "photos": []
+ },
+ {
+  "id": "RC-00186",
+  "formattedAddress": "6982 SE 79 Ave, Miami Gardens, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33177",
+  "latitude": 26.244272,
+  "longitude": -80.437107,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2403,
+  "price": 4225,
+  "status": "Active",
+  "daysOnMarket": 124,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 89",
+   "email": null
+  },
+  "listingOffice": null,
+  "mlsNumber": "A11091326",
+  "photos": []
+ },
+ {
+  "id": "RC-00187",
+  "formattedAddress": "7019 NE 92 Ter, Doral, FL",
+  "city": "Coral Gables",
+  "state": "FL",
+  "zipCode": "33194",
+  "latitude": 25.853661,
+  "longitude": -80.217318,
+  "propertyType": "House",
+  "bedrooms": null,
+  "bathrooms": 2.0,
+  "price": 4650,
+  "status": "Active",
+  "daysOnMarket": 36,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 90",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11091817",
+  "photos": []
+ },
+ {
+  "id": "RC-00188",
+  "formattedAddress": "7056 SW 105 Ct, Hollywood, FL",
+  "city": "Kendall",
+  "state": "FL",
+  "zipCode": "33012",
+  "latitude": 25.79735,
+  "longitude": -80.388959,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1412,
+  "price": 2850,
+  "status": "Active",
+  "daysOnMarket": 142,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 91",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11092308",
+  "photos": []
+ },
+ {
+  "id": "RC-00189",
+  "formattedAddress": "7093 NW 118 Dr, Aventura, FL",
+  "city": "Aventura",
+  "state": "FL",
+  "zipCode": "33029",
+  "latitude": 25.50846,
+  "longitude": -80.05962,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1818,
+  "price": 3400,
+  "status": "Active",
+  "daysOnMarket": 43,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 92",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "eXp Realty"
+  },
+  "mlsNumber": "A11092799",
+  "photos": []
+ },
+ {
+  "id": "RC-00190",
+  "formattedAddress": "7130 SE 131 St, Coral Gables, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33046",
+  "latitude": 25.810457,
+  "longitude": -80.382315,
+  "propertyType": "Villa",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1909,
+  "price": 4000,
+  "status": "Active",
+  "daysOnMarket": 2,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 93",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "BHHS EWM Realty"
+  },
+  "mlsNumber": "A11093290",
+  "photos": []
+ },
+ {
+  "id": "RC-00191",
+  "formattedAddress": "7167 NE 144 Ave, Kendall, FL",
+  "city": "Hollywood",
+  "state": "FL",
+  "zipCode": "33063",
+  "latitude": 26.3297,
+  "longitude": -80.492787,
+  "propertyType": "Townhome",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2193,
+  "price": 4075,
+  "status": "Active",
+  "daysOnMarket": 0,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 94",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11093781",
+  "photos": []
+ },
+ {
+  "id": "RC-00192",
+  "formattedAddress": "7204 SW 157 Ter, Hollywood, FL",
+  "city": "Doral",
+  "state": "FL",
+  "zipCode": "33080",
+  "latitude": 25.813487,
+  "longitude": -80.089608,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 1899,
+  "price": 3975,
+  "status": "Active",
+  "daysOnMarket": 160,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 95",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "LoKation Real Estate"
+  },
+  "mlsNumber": "A11094272",
+  "photos": []
+ },
+ {
+  "id": "RC-00193",
+  "formattedAddress": "7241 NW 170 Ct, Coral Gables, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33097",
+  "latitude": 25.475303,
+  "longitude": -80.460661,
+  "propertyType": "House",
+  "bedrooms": 4,
+  "bathrooms": 2.0,
+  "squareFootage": 2484,
+  "price": 4550,
+  "status": "Active",
+  "daysOnMarket": 9,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 96",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11094763",
+  "photos": []
+ },
+ {
+  "id": "RC-00194",
+  "formattedAddress": "7278 SE 3 Dr, Coral Gables, FL",
+  "city": "Miami Gardens",
+  "state": "FL",
+  "zipCode": "33114",
+  "latitude": 25.692642,
+  "longitude": -80.495484,
+  "propertyType": "Townhome",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1746,
+  "price": 2575,
+  "status": "Active",
+  "daysOnMarket": 80,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 0",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Coldwell Banker Realty"
+  },
+  "mlsNumber": "A11095254",
+  "photos": []
+ },
+ {
+  "id": "RC-00195",
+  "formattedAddress": "7315 NE 16 St, Aventura, FL",
+  "city": "Hialeah",
+  "state": "FL",
+  "zipCode": "33131",
+  "latitude": 25.414673,
+  "longitude": -80.090403,
+  "propertyType": "Townhome",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2028,
+  "price": 3575,
+  "status": "Active",
+  "daysOnMarket": 14,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 1",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11095745",
+  "photos": []
+ },
+ {
+  "id": "RC-00196",
+  "formattedAddress": "7352 SW 29 Ave, Hollywood, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33148",
+  "latitude": 25.752607,
+  "longitude": -80.232297,
+  "propertyType": "House",
+  "bedrooms": 2,
+  "bathrooms": 2.0,
+  "squareFootage": 1402,
+  "price": 2950,
+  "status": "Active",
+  "daysOnMarket": 174,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 2",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Avanti Way"
+  },
+  "mlsNumber": "A11096236",
+  "photos": []
+ },
+ {
+  "id": "RC-00197",
+  "formattedAddress": "7389 NW 42 Ter, Doral, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33165",
+  "latitude": 26.224687,
+  "longitude": -80.24066,
+  "propertyType": "House",
+  "bedrooms": 5,
+  "bathrooms": 2.5,
+  "squareFootage": 3019,
+  "price": 4975,
+  "status": "Active",
+  "daysOnMarket": 22,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 3",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11096727",
+  "photos": []
+ },
+ {
+  "id": "RC-00198",
+  "formattedAddress": "7426 SE 55 Ct, Cutler Bay, FL",
+  "city": "Hollywood",
+  "state": "FL",
+  "zipCode": "33182",
+  "latitude": 25.419653,
+  "longitude": -80.064658,
+  "propertyType": "House",
+  "bedrooms": null,
+  "bathrooms": 2.5,
+  "squareFootage": 2681,
+  "price": 5350,
+  "status": "Active",
+  "daysOnMarket": 47,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 4",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Compass Florida"
+  },
+  "mlsNumber": "A11097218",
+  "photos": []
+ },
+ {
+  "id": "RC-00199",
+  "formattedAddress": "7463 NE 68 Dr, Hialeah, FL",
+  "city": "Brickell",
+  "state": "FL",
+  "zipCode": "33000",
+  "latitude": 26.101811,
+  "longitude": -80.382361,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2208,
+  "price": 3750,
+  "status": "Active",
+  "daysOnMarket": 164,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 5",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Avanti Way"
+  },
+  "mlsNumber": "A11097709",
+  "photos": []
+ },
+ {
+  "id": "RC-00200",
+  "formattedAddress": "7500 SW 81 St, Brickell, FL",
+  "city": "Hollywood",
+  "state": "FL",
+  "zipCode": "33017",
+  "latitude": 25.442912,
+  "longitude": -80.444628,
+  "propertyType": "House",
+  "bedrooms": 3,
+  "bathrooms": 2.0,
+  "squareFootage": 2036,
+  "price": 3900,
+  "status": "Active",
+  "daysOnMarket": 1,
+  "listedDate": null,
+  "listingAgent": {
+   "name": "Agent 6",
+   "email": null
+  },
+  "listingOffice": {
+   "name": "Keyes Company"
+  },
+  "mlsNumber": "A11098200",
+  "photos": []
+ }
+]
