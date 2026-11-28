@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Week 4 day 3 replaces these with real values via scripts/update_meta.py.
+     Leaving them obviously wrong is deliberate: a placeholder you can see is
+     better than a plausible one you forget. -->
+<title>TODO: title under 60 characters | Cove</title>
+<meta name="description" content="TODO: 140 to 160 characters">
+<link rel="canonical" href="TODO: the absolute URL of this page">
+
+<link rel="stylesheet" href="cove.css">
+</head>
+<body>
+
+<header class="page-head">
+  <a class="logo" href="/">
+    <svg viewBox="0 0 40 40" aria-hidden="true" width="36" height="36">
+      <rect width="40" height="40" rx="12" fill="#1F2A40"/>
+      <path d="M8 24c3.5 0 3.5-3 7-3s3.5 3 7 3 3.5-3 7-3c1.6 0 2.5.6 3 1.2"
+            fill="none" stroke="#889BBA" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M11 20V15.5L20 9l9 6.5V20" fill="none" stroke="#B6CFF9"
+            stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>Cove</span>
+  </a>
+</header>
+
+<main class="wrap">
+
+  <!-- This text is in the HTML, not rendered by JavaScript, so a search
+       engine can read it even if the fetch never runs. Week 4 day 3. -->
+  <h1>Miami neighborhoods for shared houses</h1>
+  <p class="lede">
+    Compare neighborhoods on walkability, quiet and value, with live median
+    rent per room from Cove's listed homes.
+  </p>
+
+  <!-- The four states. All four must exist before this page is done. -->
+  <p id="cards-loading" class="state">Loading neighborhoods...</p>
+  <p id="cards-empty" class="state" hidden>
+    No neighborhoods to show yet.
+  </p>
+  <p id="cards-error" class="state" hidden>
+    We could not load neighborhoods just now.
+    <button id="cards-retry" class="btn" type="button">Retry</button>
+  </p>
+
+  <!-- YOUR WORK GOES HERE: week 4 day 2 fills this grid from the API. -->
+  <section id="cards" class="cards" aria-live="polite"></section>
+
+  <!-- Every number on this page needs a provenance line. Week 2 day 2 wrote
+       the sentence; day 2 of week 4 fills in the real figures. -->
+  <p class="src" id="provenance"></p>
+
+</main>
+
+<script src="config.js"></script>
+<script src="cards.js"></script>
+</body>
+</html>
