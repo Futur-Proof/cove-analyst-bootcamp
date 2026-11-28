@@ -1,14 +1,14 @@
 # The practice database
 
-You will practise against **two copies of the same schema**:
+You practise in **Supabase**, in a browser tab. Hosted Postgres with a SQL editor, a table browser,
+roles, row-level security, and an auto-generated REST API. It is what Cove actually runs on, and it
+means you never install a database or type a command.
 
-| Where | Why | Used in |
-| --- | --- | --- |
-| **Supabase** (hosted Postgres, free tier) | This is what Cove actually runs. You get the SQL editor, the table browser, roles, row-level security, and the auto-generated REST API | Every week. Primary |
-| **Local Postgres** via `psql` | Works offline, instant, and nothing you do can be seen by anyone. Also where you learn `EXPLAIN` without network noise | Fallback and week 2 day 4 |
+The seed is deterministic, which is why every solution file can quote an exact number. Your 400 rows
+are identical to everyone else's 400 rows.
 
-Both are seeded from the same 5 files, so an exercise answer is identical in both. The seed is
-deterministic, which is why solutions can quote exact numbers.
+A local Postgres copy is available as an [optional appendix](#optional-appendix-a-local-copy) if you
+prefer working offline. Nothing in the course needs it.
 
 **Everything here is synthetic.** 400 invented listings shaped like Cove's real 7,199. No real
 address, owner, agent or listing is in this data. You cannot leak anything by sharing a screenshot.
@@ -86,22 +86,23 @@ SUPABASE_PUBLISHABLE_KEY=eyJhbGciOi...
 7. **The free tier pauses a project after 7 days of no activity.** It comes back when you open it,
    but the first query after a pause can take 30 seconds. That is not your query being slow.
 
-## Local Postgres (offline fallback)
+## Starting over
+
+You cannot break this data in a way that matters. To reset at any time, run `00-schema.sql` again
+(it drops and recreates every table), then `01-seed.sql`, then the other 3. 30 seconds. Break things
+freely, that is what a sandbox is.
+
+## Optional appendix: a local copy
+
+Only if you prefer offline work. Install Postgres, then in a terminal:
 
 ```bash
 createdb cove_local
 for f in cove/sql/0*.sql; do psql -v ON_ERROR_STOP=1 cove_local -f "$f"; done
-psql cove_local -c "select count(*) from public.homes_for_rent;"   -- 364
+psql cove_local -c "select count(*) from public.homes_for_rent;"   # 364
 ```
 
-To start over at any time:
-
-```bash
-dropdb cove_local && createdb cove_local
-for f in cove/sql/0*.sql; do psql -v ON_ERROR_STOP=1 cove_local -f "$f"; done
-```
-
-Rebuilding takes under a second. Break things freely.
+Every exercise answer is identical in both copies.
 
 ## What is in the data
 

@@ -1,108 +1,82 @@
 # Setup
 
-Do this before day 1. Budget 2 hours. Nothing here is optional, and nothing here assumes you have
-installed developer tools before.
+Do this before day 1. Budget 90 minutes.
+
+**Nothing in this course requires you to type a terminal command.** Everything runs in 2 places: a
+browser tab, and buttons inside VS Code. If you would rather use a terminal, there is an
+[appendix](#appendix-the-terminal-equivalents) at the end, but you can ignore it completely.
 
 ## 1. VS Code
 
 VS Code is your IDE. An IDE ("integrated development environment") is a text editor that also knows
-about the language you are writing, runs your code, talks to git, and hosts Claude.
+about the language you are writing, runs your code, and talks to GitHub, all with buttons.
 
 1. Download from <https://code.visualstudio.com> and install it.
-2. Open it. Press `Cmd+Shift+P` (macOS) or `Ctrl+Shift+P` (Windows). That is the **command palette**,
-   and it is how you reach every feature by name. Learn this shortcut before anything else.
-3. Install these 4 extensions. Click the squares icon in the left bar, search each name, click Install.
+2. Open it. Press `Cmd+Shift+P` (macOS) or `Ctrl+Shift+P` (Windows). That is the **command palette**.
+   It is how you reach every feature in VS Code by typing its name. **This is the only shortcut you
+   must memorise**, because it replaces every command you would otherwise type in a terminal.
+3. Install these 4 extensions. Click the squares icon in the left bar, search each name, click
+   **Install**.
 
-| Extension | Why |
+| Extension | Gives you |
 | --- | --- |
-| Claude Code | Your pair mentor, inside the editor |
-| PostgreSQL (by Chris Kolkman) | Run SQL against the sandbox and see results in a grid |
-| Python (by Microsoft) | Syntax, linting, and the Run button for week 3 |
-| Even Better TOML | Reads config files without complaining |
+| **Claude Code** | Your pair mentor, in a side panel |
+| **PostgreSQL** (Chris Kolkman) | Run SQL and see results in a grid, inside the editor |
+| **Python** (Microsoft) | A green Run button on every Python file |
+| **GitHub Pull Requests and Issues** | Your issues and Kanban cards in the sidebar |
 
-4. Open the command palette, type "Terminal: Create New Terminal". A shell appears at the bottom of
-   the window. Every command in this course is typed there.
+**The 5 things you will click constantly:**
 
-**The 6 shortcuts worth memorising now:**
-
-| Shortcut | Does |
+| Where | What it does |
 | --- | --- |
-| `Cmd/Ctrl+Shift+P` | Command palette, every feature by name |
+| Command palette (`Cmd/Ctrl+Shift+P`) | Every feature, by name |
+| Files icon, top of the left bar | Browse the course files |
+| Source Control icon (the branching lines) | Save your work to GitHub. Replaces all git commands |
+| Run button (the triangle, top right of a Python file) | Runs that file |
 | `Cmd/Ctrl+P` | Jump to a file by typing part of its name |
-| `Cmd/Ctrl+Shift+F` | Search every file in the project |
-| `Ctrl+` ` | Show or hide the terminal |
-| `Cmd/Ctrl+S` | Save. Do it constantly |
-| `F2` | Rename a thing everywhere at once |
 
-## 2. Git and the GitHub CLI
+## 2. Get the course onto your machine
 
-Git tracks every version of every file. GitHub stores it online. The `gh` CLI drives GitHub from the
-terminal, which is how you will run your Kanban board.
+All in the browser and VS Code. No commands.
 
-```bash
-# macOS
-brew install git gh
-# Windows: install Git from git-scm.com, then gh from cli.github.com
+1. Go to <https://github.com/Futur-Proof/cove-analyst-bootcamp> and sign in (create a free GitHub
+   account if you do not have one).
+2. Click **Fork**, top right, then **Create fork**. You now own a copy. Your work goes in your copy,
+   which is what lets you have your own board and your own issues.
+3. On **your** fork, click the green **Code** button, then **Open with GitHub Desktop**? No. Instead:
+   copy the HTTPS URL shown there.
+4. In VS Code: command palette, type `Git: Clone`, press Enter, paste the URL, press Enter, and pick
+   a folder (your Documents folder is fine). When it asks "Would you like to open the cloned
+   repository?", click **Open**.
+5. VS Code will ask you to sign in to GitHub. Click **Allow** and complete it in the browser. This is
+   what lets the Source Control panel push your work later.
 
-git --version
-gh --version
-gh auth login            # choose GitHub.com, HTTPS, and log in through the browser
+You now have the course open in your editor and connected to your GitHub account.
+
+## 3. The practice database
+
+You will practise against **Supabase**, which is hosted Postgres with a browser-based SQL editor.
+This is what Cove actually runs on, and it means your database lives in a tab, not on your machine.
+
+Full walkthrough with every click: **[`cove/sql/README.md`](../cove/sql/README.md)**. In outline:
+
+1. Sign up at <https://supabase.com>, click **New project**, name it `cove-sandbox`, save the
+   generated database password in your password manager, choose the Free plan.
+2. Wait about 2 minutes.
+3. Open **SQL Editor** in the left sidebar, then **New query**.
+4. Open each of these 5 files in VS Code, select all (`Cmd/Ctrl+A`), copy, paste into the SQL editor,
+   click **Run**. In this order:
+   `cove/sql/00-schema.sql`, `01-seed.sql`, `02-views.sql`, `03-indexes.sql`, `04-roles-and-rls.sql`
+5. Confirm it worked. Paste this and Run:
+
+```sql
+select 'listings' as t, count(*) from public.rental_listings
+union all select 'active',   count(*) from public.homes_for_rent
+union all select 'tagged',   count(hood) from public.rental_listings
+union all select 'quiz',     count(*) from public.quiz_responses;
 ```
 
-Then set who you are, once:
-
-```bash
-git config --global user.name  "Your Name"
-git config --global user.email "you@example.com"
-git config --global init.defaultBranch main
-git config --global pull.rebase true
-```
-
-Clone this course repo and make it your working folder:
-
-```bash
-gh repo clone Futur-Proof/cove-analyst-bootcamp
-cd cove-analyst-bootcamp
-code .                   # opens this folder in VS Code
-```
-
-## 3. Postgres
-
-You need a Postgres server on your own machine. This is where the sandbox database lives.
-
-```bash
-# macOS
-brew install postgresql@16
-brew services start postgresql@16
-echo 'export PATH="/opt/homebrew/opt/postgresql@16/bin:$PATH"' >> ~/.zshrc && source ~/.zshrc
-
-# Windows: install from postgresql.org, accept the defaults, let it add psql to PATH
-psql --version
-```
-
-`psql` is the Postgres command-line client. It is how you run SQL files and it is the fastest place
-to check a number.
-
-Build the sandbox:
-
-```bash
-createdb cove_local
-psql cove_local -f cove/sql/00-schema.sql
-psql cove_local -f cove/sql/01-seed.sql
-psql cove_local -f cove/sql/02-views.sql
-psql cove_local -f cove/sql/03-indexes.sql
-psql cove_local -f cove/sql/04-roles-and-rls.sql
-```
-
-Confirm it worked. You should get exactly these 4 numbers:
-
-```bash
-psql cove_local -c "
-select 'listings' as t, count(*) from rental_listings
-union all select 'active', count(*) from homes_for_rent
-union all select 'tagged', count(hood) from rental_listings
-union all select 'quiz', count(*) from quiz_responses;"
-```
+You must get exactly these 4 numbers:
 
 | t | count |
 | --- | --- |
@@ -111,71 +85,98 @@ union all select 'quiz', count(*) from quiz_responses;"
 | tagged | 117 |
 | quiz | 260 |
 
-If `tagged` is not 117, your seed did not run with the fixed random seed. Drop the database with
-`dropdb cove_local` and start again from `createdb`.
+If `tagged` is not 117, re-run `01-seed.sql` **whole, in one Run**. The `select setseed(0.42)` line
+at the top fixes the random numbers, and it only applies to the Run that contains it.
 
-**4 `psql` things that will save you an hour each:**
+### Optional: see your SQL results inside VS Code
 
-| Command | Does |
-| --- | --- |
-| `\dt` | List tables |
-| `\d rental_listings` | Describe one table, columns, types, indexes |
-| `\x` | Toggle expanded output, so one wide row prints as a list |
-| `\e` | Open the last query in your editor to fix it |
+Nice to have, not required. In Supabase go to **Project Settings**, then **Database**, and copy the
+connection string. In VS Code: command palette, `PostgreSQL: Add Connection`, paste it. Now you can
+run SQL from a `.sql` file with `Cmd/Ctrl+Shift+E` and see the grid in the editor. Most people stay
+in the Supabase tab for weeks 1 and 2 and that is fine.
 
-Type `\q` to quit.
+## 4. Python, without a terminal
 
-## 4. Python
+Needed from week 3 only. Set it up now anyway so it is not in your way later.
 
-Week 3 needs Python 3.11 or newer.
+1. Install Python 3.11 or newer. macOS and Windows: download from <https://www.python.org/downloads>
+   and run the installer. **On Windows, tick "Add Python to PATH"** on the first screen.
+2. Restart VS Code so it notices.
+3. Command palette, type `Python: Create Environment`, press Enter.
+   - Choose **Venv**
+   - Choose the Python version you just installed
+   - When it offers to install from `requirements.txt`, **tick it** and press OK
+4. Wait for the progress bar. VS Code has now created a private package folder for this project and
+   installed everything the course needs. You did not open a terminal.
+5. Check it. Open `cove/scripts/check_setup.py` and click the **Run** button (the triangle, top
+   right). The output panel should print:
 
-```bash
-python3 --version           # if this is below 3.11, install a newer one
+```
+python ok
+requests ok
+psycopg ok
+pandas ok
+dotenv ok
+setup complete
 ```
 
-macOS: `brew install python@3.12`. Windows: install from python.org and tick "Add Python to PATH".
-
-Create a virtual environment. A virtual environment is a private folder of packages for this project
-only, so installing something here cannot break anything else on your machine.
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install --upgrade pip
-pip install -r requirements.txt
-python -c "import pandas, requests, psycopg; print('ready')"
-```
-
-You must run `source .venv/bin/activate` in every new terminal. When it is active your prompt starts
-with `(.venv)`. If an import fails, that is almost always the reason.
+If a line says `MISSING`, run `Python: Create Environment` again and make sure the `requirements.txt`
+box is ticked.
 
 ## 5. Claude Code
 
-Install the CLI and sign in. The VS Code extension uses the same session.
+1. In VS Code, click the Claude icon in the left bar (installed in step 1).
+2. Click **Sign in** and complete it in the browser. You need a Claude Pro or Max subscription.
+3. Check that mentor mode is on: in the Claude panel, ask **"what is your role in this repo?"**
 
-```bash
-npm install -g @anthropic-ai/claude-code    # needs Node 18+
-claude                                       # first run walks you through sign-in
-```
+It should say it explains, reviews and quizzes, and will not write your exercise answers. That is
+because it reads `CLAUDE.md` at the top of this repo automatically. If it instead offers to do your
+exercises for you, tell it to read `CLAUDE.md` and try again.
 
-Inside this repo, Claude reads `CLAUDE.md` automatically, which puts it in mentor mode. Check that it
-worked: start `claude` in the repo and ask "what is your role in this repo?". If it offers to write
-your exercises for you, it has not read the file, and you should say so.
+## 6. Your Kanban board
 
-## 6. Accounts to create
+Done entirely in the browser. 10 minutes, walked through click by click in
+[GitHub Projects as your Kanban](02-github-projects-kanban.md). Do that now, before day 1.
+
+## 7. Accounts to create
 
 | Account | Needed for | Cost |
 | --- | --- | --- |
-| GitHub | Everything. Your Kanban board lives here | Free |
-| Google Search Console | Week 4. Use the Google account that will own the domain | Free |
-| Supabase | Week 4, to see a hosted Postgres and PostgREST. The free tier is enough | Free |
-| RentCast | Week 3, optional. The repo ships recorded fixtures so you can skip this | Free trial |
+| GitHub | Everything. Your fork, your issues, your board | Free |
+| Supabase | The practice database, every week | Free |
+| Claude Pro or Max | Your pair mentor and your artifact pages | Paid |
+| Google Search Console | Week 4. Use a Google account you will keep | Free |
+| RentCast | Week 3, **optional**. The repo ships recorded API responses so you can skip this entirely | Free trial |
 
 ## Done when
 
-- [ ] `code .` opens the repo and the 4 extensions are installed
-- [ ] `gh auth status` says you are logged in
-- [ ] The sandbox check returns 400, 364, 117, 260
-- [ ] `python -c "import pandas, requests, psycopg; print('ready')"` prints `ready`
-- [ ] `claude` runs in the repo and describes itself as a mentor, not an implementer
-- [ ] You can name what `Cmd+Shift+P` does without looking
+- [ ] VS Code opens your fork of the course, with 4 extensions installed
+- [ ] The Source Control icon shows your repo and you are signed in to GitHub
+- [ ] The Supabase check returns 400, 364, 117, 260
+- [ ] `check_setup.py` prints `setup complete`
+- [ ] Claude describes itself as a mentor that will not write your exercises
+- [ ] Your board exists with 6 columns and 20 cards
+- [ ] You can open the command palette without looking it up
+
+---
+
+## Appendix: the terminal equivalents
+
+Only if you prefer it. Nothing in the course requires these.
+
+```bash
+# clone
+gh repo fork Futur-Proof/cove-analyst-bootcamp --clone --remote
+
+# local database instead of Supabase
+createdb cove_local
+for f in cove/sql/0*.sql; do psql -v ON_ERROR_STOP=1 cove_local -f "$f"; done
+psql cove_local -c "select count(*) from public.homes_for_rent;"   # 364
+
+# python
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt && python cove/scripts/check_setup.py
+
+# board
+bash cove/scripts/seed-board.sh
+```
