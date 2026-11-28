@@ -30,8 +30,9 @@ from collections import Counter
 import psycopg
 from psycopg.types.json import Jsonb
 
-HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
+# The fake API lives in cove/scripts/, two levels up from this solutions folder.
+ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
+sys.path.insert(0, str(ROOT / "cove" / "scripts"))
 
 import fake_rentcast as api        # noqa: E402  the local stand-in
 
