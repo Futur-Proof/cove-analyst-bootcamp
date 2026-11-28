@@ -1,0 +1,390 @@
+<title>Cove Analyst Bootcamp</title>
+<meta name="description" content="A 4 week course that takes an Excel and forecasting analyst to proficient SQL, functional Python and a shipped feature on Cove.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="cove.css">
+
+<div class="wrap">
+<aside class="rail">
+  <a class="logo" href="../../README.md"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#1F2A40"/><path d="M8 24c3.5 0 3.5-3 7-3s3.5 3 7 3 3.5-3 7-3c1.6 0 2.5.6 3 1.2" fill="none" stroke="#889BBA" stroke-width="2.4" stroke-linecap="round"/><path d="M11 20V15.5L20 9l9 6.5V20" fill="none" stroke="#B6CFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 29c3.5 0 3.5-3 7-3s3.5 3 7 3 3.5-3 7-3c1.6 0 2.5.6 3 1.2" fill="none" stroke="#B6CFF9" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> Cove</a>
+  <nav>
+    <a href="#start">Start here</a>
+    <a href="#arc">The 4 week arc</a>
+    <a href="#week1">Week 1 &middot; SQL foundations</a>
+    <a href="#week2">Week 2 &middot; SQL that earns its keep</a>
+    <a href="#week3">Week 3 &middot; Python and APIs</a>
+    <a href="#week4">Week 4 &middot; Ship a Cove feature</a>
+    <a href="#day">How a day works</a>
+    <a href="#stack">The stack you learn on</a>
+    <a href="#business">What Cove is</a>
+    <a href="#supply">Where supply comes from</a>
+    <a href="#market">How big the opportunity is</a>
+    <a href="#brand">Brand, and why you care</a>
+    <a href="#exit">What you can do at the end</a>
+    <a href="#blocks">What blocks what</a>
+  </nav>
+</aside>
+
+<main>
+
+<section class="hero">
+  <div class="top">
+    <a class="logo mobile-logo" href="../../README.md"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#1F2A40"/><path d="M8 24c3.5 0 3.5-3 7-3s3.5 3 7 3 3.5-3 7-3c1.6 0 2.5.6 3 1.2" fill="none" stroke="#889BBA" stroke-width="2.4" stroke-linecap="round"/><path d="M11 20V15.5L20 9l9 6.5V20" fill="none" stroke="#B6CFF9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 29c3.5 0 3.5-3 7-3s3.5 3 7 3 3.5-3 7-3c1.6 0 2.5.6 3 1.2" fill="none" stroke="#B6CFF9" stroke-width="2.4" stroke-linecap="round" opacity=".55"/></svg> Cove</a>
+    <span class="stamp">Analyst onboarding &middot; 4 weeks &middot; 60 hours</span>
+  </div>
+  <h1>Excel and forecasting on Monday. <em>Proficient in SQL</em> four weeks later.</h1>
+  <dl class="memo">
+    <dt>For</dt><dd>An analyst whose only tools so far have been Excel and forecasting</dd>
+    <dt>Against</dt><dd>Cove, a Miami housemate marketplace, and its real Postgres, API and site</dd>
+    <dt>Shape</dt><dd>20 lessons, 3 hours each, 5 days a week. Written to be worked alone</dd>
+    <dt>Priority</dt><dd>SQL above all else. Python to intermediate and functional, not further</dd>
+  </dl>
+  <div class="stats">
+    <div class="stat"><b>20</b><span>lessons of 3 hours, one Kanban card each</span></div>
+    <div class="stat"><b>10</b><span>of the 20 are SQL. It is the point of the course</span></div>
+    <div class="stat"><b>400</b><span>synthetic listings in the practice database, shaped like the real 7,199</span></div>
+    <div class="stat"><b>117</b><span>of those 400 carry a neighborhood tag. The other 283 are the lesson</span></div>
+    <div class="stat"><b>6</b><span>explainer pages you build and keep updating. The evidence</span></div>
+  </div>
+  <p class="src">Figures from the course sandbox, which is deterministic: every learner gets the same 400 rows, so every solution file can quote an exact answer. Production figures come from the Cove Strategy Book, November 2026.</p>
+</section>
+
+<section id="start">
+  <p class="eyebrow">Start here</p>
+  <h2>What this course is, and what it refuses to be</h2>
+  <p class="lede">It is 4 weeks of doing the actual job of a data analyst at a small startup, with the explanations written out in full so nobody has to sit next to you.</p>
+  <div class="prose">
+    <p>The learner can build a pivot table, write <code>VLOOKUP</code>, and forecast a series. They have never written SQL or Python, never used an IDE, never used git, never called an API. Every lesson is written from that starting line.</p>
+    <p><b>Three refusals shape the whole thing.</b></p>
+    <p><b>It refuses to require a terminal.</b> Everything happens in a browser tab or a button in VS Code. A person learning SQL should be fighting NULL semantics, not <code>PATH</code>.</p>
+    <p><b>It refuses to let the agent do the work.</b> Claude is a mentor here: it explains, reviews and quizzes, and the repo instructs it to refuse to write the exercises. 20 finished exercises and no skills is the failure mode this course is built to avoid.</p>
+    <p><b>It refuses to teach SQL as syntax.</b> Every lesson starts with a question somebody at Cove actually asked, and ends with the sentence you would send back, including what the number excludes.</p>
+  </div>
+  <div class="tip"><b>The job, in one line.</b> Be the person who knows where every number comes from. When the owner asks how many 3 bedroom homes are in Coral Gables under $4,000, answer it from the database, say how fresh the data is, and say what it does not include.</div>
+</section>
+
+<section id="arc">
+  <p class="eyebrow">Chapter 1</p>
+  <h2>The 4 week arc</h2>
+  <p class="lede">Each week ends with something that works. Nothing is learned to be useful later.</p>
+  <div class="diagram"><svg class="dg" viewBox="0 0 980 300" role="img" aria-label="Four weeks left to right: SQL foundations, SQL that earns its keep, Python and APIs, ship a Cove feature. Two bands run underneath across all four weeks: Claude as a mentor and the Kanban board, and the six explainer pages.">
+  <rect class="lane" x="0" y="196" width="980" height="42" rx="10"/>
+  <rect class="lane" x="0" y="246" width="980" height="42" rx="10"/>
+  <text class="lh" x="10" y="190">The four weeks</text>
+
+  <g><rect class="n hot" x="8" y="40" width="216" height="128" rx="14"/>
+    <text class="t" x="28" y="70">Week 1</text>
+    <text class="s" x="28" y="92">SQL foundations</text>
+    <text class="s" x="28" y="112">select, where, NULL</text>
+    <text class="s" x="28" y="130">group by, joins</text>
+    <text class="s" x="28" y="148">CTEs, temp tables</text></g>
+
+  <g><rect class="n hot" x="256" y="40" width="216" height="128" rx="14"/>
+    <text class="t" x="276" y="70">Week 2</text>
+    <text class="s" x="276" y="92">SQL that earns it</text>
+    <text class="s" x="276" y="112">windows, percentiles</text>
+    <text class="s" x="276" y="130">dates, a forecast</text>
+    <text class="s" x="276" y="148">indexes, schema, RLS</text></g>
+
+  <g><rect class="n" x="504" y="40" width="216" height="128" rx="14"/>
+    <text class="t" x="524" y="70">Week 3</text>
+    <text class="s" x="524" y="92">Python and APIs</text>
+    <text class="s" x="524" y="112">types, loops, functions</text>
+    <text class="s" x="524" y="130">HTTP, paging, 429s</text>
+    <text class="s" x="524" y="148">upsert into Postgres</text></g>
+
+  <g><rect class="n" x="752" y="40" width="220" height="128" rx="14"/>
+    <text class="t" x="772" y="70">Week 4</text>
+    <text class="s" x="772" y="92">Ship a feature</text>
+    <text class="s" x="772" y="112">spec, then phases</text>
+    <text class="s" x="772" y="130">responsive cards</text>
+    <text class="s" x="772" y="148">SEO, Search Console</text></g>
+
+  <path class="a" d="M224 104h24"/><polygon class="ah" points="248,104 240,100 240,108"/>
+  <path class="a" d="M472 104h24"/><polygon class="ah" points="496,104 488,100 488,108"/>
+  <path class="a" d="M720 104h24"/><polygon class="ah" points="744,104 736,100 736,108"/>
+
+  <text class="al" x="18" y="222">Claude as a mentor, and one Kanban card per lesson</text>
+  <path class="a" d="M470 216h494"/><polygon class="ah" points="964,216 956,212 956,220"/>
+  <text class="al" x="18" y="272">Six explainer pages, built on day 1 and updated every day after</text>
+  <path class="a dash" d="M540 266h424"/><polygon class="ah" points="964,266 956,262 956,270"/>
+
+  <text class="s" x="18" y="30">Deliverable each week, nothing learned to be useful later</text>
+</svg></div>
+  <div class="legend"><span><i></i> Runs through the whole course</span><span><i class="d"></i> Introduced, then used daily</span></div>
+  <div class="phases">
+    <div class="phase now">
+      <p class="eyebrow">Weeks 1 and 2</p>
+      <h3>Learn to ask the database</h3>
+      <ul class="clean"><li>10 of the 20 lessons</li><li>Filtering, joins, aggregates, CTEs, temp tables</li><li>Window functions, percentiles, date logic</li><li>Indexes, EXPLAIN, schema design, views, RLS</li></ul>
+    </div>
+    <div class="phase next2">
+      <p class="eyebrow">Week 3</p>
+      <h3>Learn to move the data</h3>
+      <ul class="clean"><li>Python to intermediate, deliberately no further</li><li>HTTP, headers, status codes, paging, quotas</li><li>Writing to Postgres with an upsert</li><li>A job that is safe to run twice</li></ul>
+    </div>
+    <div class="phase">
+      <p class="eyebrow">Week 4</p>
+      <h3>Learn to ship it</h3>
+      <ul class="clean"><li>A spec, attacked before it is built</li><li>A responsive page, mobile first</li><li>Metadata, structured data, a generated sitemap</li><li>Google Search Console, verified</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="week1">
+  <p class="eyebrow">Chapter 2</p>
+  <h2>Week 1 &middot; SQL foundations, and GitHub</h2>
+  <p class="lede">Reading a database, filtering it honestly, and building an answer in stages. GitHub arrives in a 12 to 15 minute block at the start of each day, cumulatively, in the order it is needed.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Day</th><th>Lesson</th><th>SQL</th><th>GitHub</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><b>Reading a table</b></td><td><code>select</code>, <code>from</code>, aliases, calculated columns, <code>order by</code>, <code>limit</code>, <code>offset</code>, <code>distinct</code>, clause execution order</td><td class="muted">Repos, forks, reading a file on github.com, your first commit</td></tr>
+      <tr><td>2</td><td><b>Filtering, and what NULL does</b></td><td><code>where</code>, every operator, <code>and</code>/<code>or</code> precedence, <code>in</code>, <code>between</code>, <code>ilike</code>, and the 6 ways NULL changes an answer</td><td class="muted">Branches, one per day</td></tr>
+      <tr><td>3</td><td><b>Aggregates and group by</b></td><td><code>count</code>, <code>sum</code>, <code>avg</code>, <code>group by</code>, <code>having</code>, <code>filter</code>, grouping with <code>coalesce</code></td><td class="muted">Push, remotes, <code>origin</code>, reading your own diff</td></tr>
+      <tr><td>4</td><td><b>Joins</b></td><td><code>inner</code> vs <code>left</code>, direction, the <code>on</code> vs <code>where</code> trap, anti-joins, row multiplication</td><td class="muted">Pull requests, diffs, <code>Closes #7</code></td></tr>
+      <tr><td>5</td><td><b>Subqueries, CTEs, temp tables</b></td><td>Scalar and correlated subqueries, <code>exists</code>, <code>not exists</code>, <code>with</code>, temp tables, and which to use when</td><td class="muted">Issues are the board. Labels, milestones, writing one</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note"><b>Week 1 deliverable.</b> The neighborhood card data, produced with a 3 stage CTE and a <code>left join</code>, with every mapped neighborhood present including the one that has zero listings. That last detail is the whole of day 4 in one requirement.</div>
+  <div class="concepts">
+    <div><b>The number that teaches the most</b><span>283 of 400 listings have no neighborhood tag. <code>hood = &#39;kendall&#39;</code> returns 13 and <code>hood &lt;&gt; &#39;kendall&#39;</code> returns 104, which do not add to 400. Day 2 is built around explaining that.</span></div>
+    <div><b>The fixture that teaches the rest</b><span>One neighborhood, Morningside, has zero listings on purpose. It is the only way to learn what a <code>left join</code> is for, and what a <code>where</code> clause does to one.</span></div>
+  </div>
+</section>
+
+<section id="week2">
+  <p class="eyebrow">Chapter 3</p>
+  <h2>Week 2 &middot; SQL that earns its keep</h2>
+  <p class="lede">Statistics that are honest, time logic, the learner&#39;s Excel forecast ported to SQL, and how the database actually executes a query.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Day</th><th>Lesson</th><th>What it covers</th><th>Why Cove needs it</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><b>Window functions</b></td><td><code>over</code>, <code>partition by</code>, <code>rank</code>, <code>row_number</code>, <code>lag</code>, <code>lead</code>, running totals</td><td class="muted">Rank homes within their own neighborhood, which a <code>group by</code> cannot do</td></tr>
+      <tr><td>2</td><td><b>Medians and percentiles</b></td><td><code>percentile_cont</code>, quartiles, <code>width_bucket</code>, skew</td><td class="muted">Every published Cove figure is a median. Rent is right-skewed and the average lies</td></tr>
+      <tr><td>3</td><td><b>Dates and a forecast in SQL</b></td><td><code>date_trunc</code>, intervals, date series, gap filling, moving averages, a trend line</td><td class="muted">Time on market, listings per week, and the forecasting skill the learner already has</td></tr>
+      <tr><td>4</td><td><b>Indexes and EXPLAIN</b></td><td><code>EXPLAIN ANALYZE</code>, seq vs index scan, composite and partial indexes</td><td class="muted">The <code>/homes</code> page filters, sorts and pages 7,199 rows on a phone</td></tr>
+      <tr><td>5</td><td><b>Schema, views and RLS</b></td><td>Types, constraints, keys, views, materialized views, roles, row-level security, <code>upsert</code></td><td class="muted">Why the pull log reads as empty through the public key, and why reloading never duplicates a home</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note"><b>Week 2 deliverable.</b> Median price per room per neighborhood, with a stated minimum group size so small denominators cannot reach the page, plus a written data dictionary for <code>rental_listings</code>: one line per column, its meaning, its type, its source field, and its known gaps.</div>
+</section>
+
+<section id="week3">
+  <p class="eyebrow">Chapter 4</p>
+  <h2>Week 3 &middot; Python and APIs</h2>
+  <p class="lede">Enough Python to be useful, and the full path from a third-party API to a row in the database. The scope is deliberately bounded.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Day</th><th>Lesson</th><th>What it covers</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><b>Python for people who know Excel</b></td><td>Variables, types, <code>None</code>, indentation as syntax, <code>if</code>, f-strings, counting from 0, floats and money</td></tr>
+      <tr><td>2</td><td><b>Lists, dicts, loops, functions</b></td><td>Lists, dicts, <code>for</code>, comprehensions, functions, <code>try</code>/<code>except</code>, reading and writing JSON</td></tr>
+      <tr><td>3</td><td><b>APIs, status codes, pagination</b></td><td>HTTP, endpoints, methods, headers, keys, the codes that matter, paging, retries, 429s, quota arithmetic</td></tr>
+      <tr><td>4</td><td><b>pandas, and SQL versus pandas</b></td><td>DataFrames, <code>groupby</code>, <code>merge</code>, and when pandas is the wrong tool for a thing SQL does better</td></tr>
+      <tr><td>5</td><td><b>The loader</b></td><td>Writing to Postgres, <code>on conflict do update</code>, idempotency, logging a pull, secrets in <code>.env</code></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="concepts">
+    <div><b>In scope</b><span>Call an API, page it, reshape the result, upsert it, handle the errors that actually happen, keep the key out of the browser.</span></div>
+    <div><b>Deliberately out of scope</b><span>Classes, decorators, async, generics, packaging, web frameworks. Chasing them costs SQL practice the learner cannot afford to lose.</span></div>
+  </div>
+  <div class="note"><b>Week 3 deliverable.</b> A loader that pulls a paged API and upserts it into Postgres, safe to run twice with no duplicates, writing a row to the pull log with how much quota it burned. Quota is about 50 requests a month and a full pull costs 16, so the arithmetic is part of the job.</div>
+</section>
+
+<section id="week4">
+  <p class="eyebrow">Chapter 5</p>
+  <h2>Week 4 &middot; Ship a Cove feature</h2>
+  <p class="lede">A spec, attacked before it is built, then a phased build. One phase per card, each independently verifiable.</p>
+  <ol class="steps">
+    <li><b>Spec it, then let it be attacked</b>Write what the feature is, who it is for, what done looks like, and what is explicitly out of scope. Then have it grilled with the questions a stakeholder asks on demo day.</li>
+    <li><b>Build the page, mobile first</b>Fetch from the REST API in the browser, render the cards, handle loading and empty states, and make the grid work at 360 pixels before it works at 1440.</li>
+    <li><b>Make it legible to a machine</b>Title, description, canonical, Open Graph, JSON-LD, <code>robots.txt</code>, and a sitemap generated from the database so it cannot drift.</li>
+    <li><b>Prove Google can see it</b>Verify the property, submit the sitemap, inspect every URL, and be able to name which of crawl, index or rank each page failed at.</li>
+    <li><b>Deploy and document</b>Ship from a clean tree, write the data dictionary, publish the provenance page, and read the 20 log entries back.</li>
+  </ol>
+  <div class="note"><b>Week 4 deliverable.</b> Live neighborhood cards, responsive, indexed, with a data dictionary and a provenance page behind every number on them. Plus a capstone explainer page: 4 weeks, what I can now do, carrying its own evidence.</div>
+</section>
+
+<section id="day">
+  <p class="eyebrow">Chapter 6</p>
+  <h2>How a day works</h2>
+  <p class="lede">Every lesson is the same 3 hours in the same order, which is what makes 20 of them survivable.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Time</th><th>Block</th><th>What happens</th></tr></thead>
+    <tbody>
+      <tr><td>0:00 to 0:15</td><td><b>GitHub block</b>, then <b>Why this matters at Cove</b></td><td class="muted">Week 1 only for the GitHub block. Then the real question someone will ask, and what a bad answer costs</td></tr>
+      <tr><td>0:15 to 1:00</td><td><b>Concepts</b></td><td class="muted">Every idea from zero. No term used before it is defined. Small examples with their output printed</td></tr>
+      <tr><td>1:00 to 1:45</td><td><b>Walk through</b></td><td class="muted">Code you run, with the exact expected output, so you can always tell whether you got it right</td></tr>
+      <tr><td>1:45 to 2:40</td><td><b>Your turn</b></td><td class="muted">7 to 9 exercises, each stating its expected answer against the fixed seed</td></tr>
+      <tr><td>2:40 to 2:55</td><td><b>Check yourself</b></td><td class="muted">Solutions with the reasoning written out, a common mistakes table with the real error text, and a gotcha review</td></tr>
+      <tr><td>2:55 to 3:00</td><td><b>Done when</b></td><td class="muted">Tick the checklist, move the card, write 3 lines in the learning log</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="prose">
+    <p><b>Five rules make it self-sufficient.</b> No term is used before it is defined. Every example prints its output. Every exercise has an exact expected answer. Every common mistake is listed with the error text it produces. Nothing depends on a future lesson.</p>
+    <p>That is why the course needs no mentor to run. Claude is there to go deeper, not to fill gaps: explain it 5 different ways, quiz for 10 minutes, review a query in 3 passes. It is instructed to refuse to write the exercises, and the learner is told that the refusal is the feature.</p>
+  </div>
+  <div class="tip"><b>The habit with the highest return.</b> Six explainer pages, one per topic, built as artifacts and updated every time the learner&#39;s understanding changes. You cannot draw a thing you do not understand. The moment someone tries to draw how a <code>left join</code> affects row counts and cannot decide where the arrow goes, they have found the exact hole, and that is worth more than another 10 exercises.</div>
+</section>
+
+<section id="stack">
+  <p class="eyebrow">Chapter 7</p>
+  <h2>The stack you learn on</h2>
+  <p class="lede">Every one of these is in Cove production. The course meets each one at the point it is needed, not before.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Piece</th><th>What it is</th><th>Met in</th><th>Gotcha the course teaches</th></tr></thead>
+    <tbody>
+      <tr><td><b>Supabase Postgres</b></td><td>Hosted Postgres with a browser SQL editor, a table browser, roles and RLS</td><td>Week 1, day 1</td><td class="muted">The editor runs a new session per Run, so <code>setseed</code> and temp tables do not survive to the next one</td></tr>
+      <tr><td><b>PostgREST</b></td><td>Supabase turns every table and view into a REST URL automatically</td><td>Week 3, day 3</td><td class="muted">Renaming a column changes the API with no deploy, which breaks the site silently</td></tr>
+      <tr><td><b>Row-level security</b></td><td>The database decides what the browser&#39;s key is allowed to see</td><td>Week 2, day 5</td><td class="muted">RLS on with no policy returns zero rows, not an error. The pull log &quot;looks empty&quot; for this reason</td></tr>
+      <tr><td><b>RentCast</b></td><td>The listing source. Secret key, local scripts only, never a browser</td><td>Week 3, day 3</td><td class="muted">About 50 requests a month. A full pull costs 16. Check usage before pulling</td></tr>
+      <tr><td><b>A static site</b></td><td>Plain files, no build step, no server code. What is in the repo is what visitors get</td><td>Week 4, day 1</td><td class="muted">Content that only exists after JavaScript runs may never be indexed</td></tr>
+      <tr><td><b>Google Search Console</b></td><td>The only place Google says what it thinks of the site</td><td>Week 4, day 4</td><td class="muted"><code>robots.txt</code> controls crawling, not indexing. Blocking and noindexing the same page is self-defeating</td></tr>
+      <tr><td><b>GitHub Projects</b></td><td>The Kanban board. Cards are issues, so the card and the work are one object</td><td>Week 1, every day</td><td class="muted"><code>Closes #7</code> only works in a PR description or a commit, never in a comment afterwards</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="src">The practice database is a synthetic 400 row copy of this schema. No real address, owner, agent or listing is in it, so a screenshot leaks nothing and nothing a learner does can reach production.</p>
+</section>
+
+<section id="business">
+  <p class="eyebrow">Chapter 8</p>
+  <h2>What Cove is, and why an analyst matters to it</h2>
+  <p class="lede">Cove matches compatible housemates in real Miami homes: houses, townhomes and villas, never apartments or condos.</p>
+  <div class="prose">
+    <p>People take a 20 question quiz, explore neighborhoods on a map, and browse homes that have rooms to share. The line the product lives by is <b>&quot;Find a roommate who feels like home.&quot;</b></p>
+    <p>Saying no to apartments is not an oversight, it is the position. It is what makes Cove the only choice for someone who wants a calm shared house and cares who they live with, and it is why the database has a check constraint that rejects any other property type rather than trusting the loader.</p>
+  </div>
+  <div class="grid2">
+    <div class="card item">
+      <p class="eyebrow">Live today</p>
+      <h3>Four pages</h3>
+      <ul class="clean">
+        <li><b>Homepage</b> with hero search and a lifestyle match callout</li>
+        <li><b>Roommate quiz</b>, 20 questions in 6 sections, with consent and a honeypot</li>
+        <li><b>Neighborhood finder</b>, a map, editorial scores, an 8 question finder</li>
+        <li><b>Homes for rent</b>, every listing read live from Postgres, filtered, sorted and paged in the database</li>
+      </ul>
+    </div>
+    <div class="card item">
+      <p class="eyebrow">Why the analyst exists</p>
+      <h3>Nobody knows what the numbers mean yet</h3>
+      <ul class="clean">
+        <li>5,998 of 7,199 production homes have no neighborhood tag</li>
+        <li>Market sizing is editorial estimate, not sourced research</li>
+        <li>The quiz is not yet saved anywhere, so there is no survey dataset</li>
+        <li>No data dictionary exists for any column</li>
+        <li>Nobody has reconciled the pull log against the quota file</li>
+      </ul>
+    </div>
+  </div>
+  <div class="tip"><b>Every one of those 5 gaps is a week in this course.</b> The exercises are not invented. They are the follow-up list from Cove&#39;s own onboarding document, turned into lessons.</div>
+</section>
+
+<section id="supply">
+  <p class="eyebrow">Chapter 9</p>
+  <h2>Where supply comes from</h2>
+  <p class="lede">A housemate marketplace lives or dies on supply. Today the site shows whole homes. The goal is rooms with a real host behind them, so each channel is judged on how fast it turns into those.</p>
+  <div class="supply">
+    <div class="srow">
+      <div><b>Host listings from homeowners and lease holders</b><p>The &quot;List your room&quot; form is the core channel. Homeowners with a spare bedroom, and tenants filling a room. Free at launch, with a short verification call for every host.</p></div>
+      <div class="meter">
+        <div><span>Impact</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+        <div><span>Effort</span><span class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></div>
+      </div>
+    </div>
+    <div class="srow">
+      <div><b>RentCast whole-home listings</b><p>Already live. Use it as a map of what exists and as an outreach list: a 3 bedroom house at $3,475 becomes 3 rooms at about $1,160. Terms must be confirmed before public display at scale.</p></div>
+      <div class="meter">
+        <div><span>Impact</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+        <div><span>Effort</span><span class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></span></div>
+      </div>
+    </div>
+    <div class="srow">
+      <div><b>Property managers and listing agents</b><p>The data shows 1,804 listing offices, with a few leading. The analyst&#39;s week 1 day 3 exercise produces the actual call list: offices whose homes sit past the 45 day median, ranked, with a minimum group size so small denominators cannot reach the top.</p></div>
+      <div class="meter">
+        <div><span>Impact</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
+        <div><span>Effort</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></div>
+      </div>
+    </div>
+    <div class="srow">
+      <div><b>MLS or IDX through a partner broker</b><p>A licensed Miami broker sponsors a feed. Fresher, compliant listings, photos included, and a broker who earns a commission when a group leases a whole home. The long-term answer to both the quota ceiling and the missing photos.</p></div>
+      <div class="meter">
+        <div><span>Impact</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+        <div><span>Effort</span><span class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></div>
+      </div>
+    </div>
+  </div>
+  <p class="src">Impact and effort ratings are editorial estimates, carried over from the Cove Strategy Book. They are not measured, and replacing them with sourced numbers is a week 2 exercise.</p>
+</section>
+
+<section id="market">
+  <p class="eyebrow">Chapter 10</p>
+  <h2>How big the opportunity is, and why you should not trust this section</h2>
+  <p class="lede">Every number here is a planning estimate built from general knowledge of the market. No outside research was run. Replacing them with sourced figures is the learner&#39;s week 2 project.</p>
+  <div class="funnel">
+    <div><span class="k">TAM</span><p>People a year looking for a room in a shared Miami-Dade home, paying about $1,250 a month</p><span class="n">$630M rent</span></div>
+    <div><span class="k">SAM</span><p>Revenue if Cove earns about $250 per successful placement across all 42,000</p><span class="n">$10.5M a year</span></div>
+    <div><span class="k">SOM</span><p>A 3% share by year two, about 1,260 placements</p><span class="n">$315K a year</span></div>
+  </div>
+  <div class="bars">
+    <div class="bar miami"><span>Miami-Dade</span><span class="track"><i class="fill" style="width:70%"></i></span><span class="v">42,000</span></div>
+    <div class="bar"><span>Austin metro</span><span class="track"><i class="fill" style="width:50%"></i></span><span class="v">30,000</span></div>
+    <div class="bar"><span>New York, homes only</span><span class="track"><i class="fill" style="width:100%"></i></span><span class="v">60,000</span></div>
+  </div>
+  <div class="note"><b>Why this is in a course plan at all.</b> Because the first thing a new analyst is handed is a deck full of numbers like these, and the skill being taught is to ask where each one came from. The honest label on this chapter is the lesson. An analyst who repeats an editorial estimate as a fact has done the opposite of the job.</div>
+</section>
+
+<section id="brand">
+  <p class="eyebrow">Chapter 11</p>
+  <h2>Brand, and why an analyst should care</h2>
+  <p class="lede">Analysts who understand the position ask better questions of the data.</p>
+  <div class="quote">Cove is the only housemate service in Miami that matches you with people first and puts you in a real home, never an apartment block.</div>
+  <div class="grid3">
+    <div class="card item"><h3>Niche down hard</h3><p>Working adults who want a calm shared house and care who they live with. Saying no to apartments is the point of view that makes Cove memorable, and it is enforced in the schema.</p></div>
+    <div class="card item"><h3>Sell the outcome</h3><p>People want to come home to someone they get along with. Rent and square feet are supporting detail, which is why the headline metric is price per room, not price.</p></div>
+    <div class="card item"><h3>Teach, then sell</h3><p>Neighborhood guides, roommate agreement templates, how to split rent fairly. Median rent per room by neighborhood is great content, and the analyst is the one who can produce it.</p></div>
+  </div>
+  <div class="tip"><b>The analyst&#39;s version of brand consistency.</b> One palette, one voice, one promise, and that applies to charts too. A figure labelled with its population and its as-of date is on-brand. A bare number is not.</div>
+</section>
+
+<section id="exit">
+  <p class="eyebrow">Chapter 12</p>
+  <h2>What you can do at the end, unaided</h2>
+  <p class="lede">The test is whether the chat is closed. Anything that needs the agent open is not yet a skill.</p>
+  <div class="check">
+    <div class="task"><div><b>Week 1</b><span>Write a filtered, grouped, joined query with a CTE, and predict its row count before running it. Explain why a filter and its opposite do not add up to the table.</span></div><div class="chips"><span class="chip">SQL</span></div></div>
+    <div class="task"><div><b>Week 2</b><span>Read an EXPLAIN plan and say which index it used and why. Explain why a median is not an average and when a group is too small to quote.</span></div><div class="chips"><span class="chip">SQL</span><span class="chip">Postgres</span></div></div>
+    <div class="task"><div><b>Week 3</b><span>Call a paged REST API and upsert its results into Postgres. Handle a 429. Run the job twice and prove nothing duplicated.</span></div><div class="chips"><span class="chip">Python</span><span class="chip">API</span></div></div>
+    <div class="task"><div><b>Week 4</b><span>Ship a responsive feature, give it correct metadata, and prove in Search Console that Google can see it. Name which of crawl, index or rank a page failed at.</span></div><div class="chips"><span class="chip">UX</span><span class="chip">SEO</span></div></div>
+    <div class="task"><div><b>Throughout</b><span>Answer any question about Cove&#39;s homes from the database, and say in the same breath what the number excludes and how fresh it is.</span></div><div class="chips"><span class="chip live">The job</span></div></div>
+  </div>
+</section>
+
+<section id="blocks">
+  <p class="eyebrow">Chapter 13</p>
+  <h2>What blocks what</h2>
+  <p class="lede">Four things need an owner&#39;s account or approval. They are listed so the learner knows what is waiting on whom, rather than discovering it at 4pm on a Thursday.</p>
+  <ul class="qs">
+    <li><div><b>A Supabase project</b><span>Free tier is enough. Needed before week 1 day 1, and it is the only hard prerequisite. The learner can create their own.</span></div></li>
+    <li><div><b>A Claude Pro or Max subscription</b><span>For the mentor panel and the 6 artifact pages. Needed from day 1.</span></div></li>
+    <li><div><b>A RentCast key</b><span>Week 3 only, and optional: the course ships recorded API responses so the entire week works without one. If a real key is used, the 50 request monthly quota is shared with production and the arithmetic matters.</span></div></li>
+    <li><div><b>A domain and a Search Console property</b><span>Week 4 day 4. Verification by DNS needs registrar access. Without it, the URL prefix method and an HTML file at the site root is the fallback, and the lesson covers both.</span></div></li>
+    <li><div><b>A deploy target</b><span>Week 4 day 5. Any static host works. Pushing to the repo is what triggers it, which is why the branch and PR habit from week 1 is a prerequisite rather than a nicety.</span></div></li>
+  </ul>
+</section>
+
+<footer>Cove Analyst Bootcamp &middot; 20 lessons, 3 hours each &middot; SQL above all else. Listing figures and business context from the Cove Strategy Book, November 2026. Scores, ratings and market sizes are editorial estimates, which is itself one of the lessons.</footer>
+
+</main>
+</div>
