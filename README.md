@@ -77,6 +77,187 @@ nothing in here assumes otherwise.
 
 ---
 
+## The mental model: how the learning is organized
+
+Three diagrams. Read them before day 1 and again at the end of each week. They are the map the course
+follows, and each one answers a different question.
+
+### 1. The skill tree: what depends on what
+
+Nothing here is learned to be useful later. Every box is used by the boxes below it, and the arrows are
+the actual dependencies, which is why the order cannot be rearranged.
+
+```mermaid
+graph TD
+    subgraph W1["WEEK 1 &middot; SQL foundations"]
+        A1["Reading a table<br/><i>select, order by, casts, limit</i>"]
+        A2["Filtering and NULL<br/><i>where, and/or, is distinct from</i>"]
+        A3["Aggregates and group by<br/><i>count, having, filter, coalesce</i>"]
+        A4["Joins<br/><i>inner vs left, on vs where, anti-joins</i>"]
+        A5["Subqueries, CTEs, temp tables<br/><i>exists, with, 3 lifetimes</i>"]
+    end
+
+    subgraph W2["WEEK 2 &middot; SQL that earns its keep"]
+        B1["Window functions<br/><i>over, partition by, lag, top-N</i>"]
+        B2["Medians and percentiles<br/><i>percentile_cont, the small-group floor</i>"]
+        B3["Dates and forecasting<br/><i>date_trunc, gap filling, survivorship bias</i>"]
+        B4["Indexes and EXPLAIN<br/><i>Index Cond vs Filter, partial indexes</i>"]
+        B5["Schema, views, RLS<br/><i>constraints, upsert, zero rows vs denied</i>"]
+    end
+
+    subgraph W3["WEEK 3 &middot; Python and APIs"]
+        C1["Python fundamentals<br/><i>types, None, indentation, paths</i>"]
+        C2["Structures and functions<br/><i>dicts, comprehensions, nested-None</i>"]
+        C3["APIs and pagination<br/><i>status codes, retries, quota</i>"]
+        C4["pandas, and when not to<br/><i>json_normalize, melt, the SQL rule</i>"]
+        C5["The loader<br/><i>upsert, idempotency, the pull log</i>"]
+    end
+
+    subgraph W4["WEEK 4 &middot; Ship a Cove feature"]
+        D1["Responsive UX and the spec<br/><i>mobile first, 4 states, phasing</i>"]
+        D2["Build the cards<br/><i>fetch, render, the honesty rule</i>"]
+        D3["SEO and metadata<br/><i>crawl, index, rank</i>"]
+        D4["Search Console<br/><i>evidence, not guesses</i>"]
+        D5["Deploy and hand over<br/><i>dictionary, provenance, capstone</i>"]
+    end
+
+    A1 --> A2 --> A3 --> A4 --> A5
+    A2 -.->|"NULL rules<br/>apply to every<br/>aggregate"| A3
+    A2 -.->|"NULL is why<br/>on vs where<br/>matters"| A4
+    A5 --> B1
+    A3 --> B2
+    B1 -->|"needs a CTE<br/>to filter on"| B2
+    A1 --> B3
+    B2 --> B3
+    A4 --> B4
+    B4 --> B5
+    A5 --> B5
+
+    B5 --> C5
+    C1 --> C2 --> C3 --> C4 --> C5
+    A2 -.->|"None is NULL,<br/>same reasoning"| C1
+    C3 -.->|"filter at the<br/>source"| C4
+
+    C5 --> D2
+    B2 -->|"the suppression<br/>rule ships"| D2
+    B5 -->|"the view IS<br/>the API"| D2
+    D1 --> D2 --> D3 --> D4 --> D5
+    A4 -.->|"all 12 hoods,<br/>including the<br/>empty one"| D2
+
+    classDef w1 fill:#E6EEFD,stroke:#1F2A40,stroke-width:1.5px,color:#1F2A40
+    classDef w2 fill:#DCE6FB,stroke:#1F2A40,stroke-width:1.5px,color:#1F2A40
+    classDef w3 fill:#F1F1F1,stroke:#5C6F90,stroke-width:1.5px,color:#1F2A40
+    classDef w4 fill:#FFFFFF,stroke:#889BBA,stroke-width:1.5px,color:#1F2A40
+    class A1,A2,A3,A4,A5 w1
+    class B1,B2,B3,B4,B5 w2
+    class C1,C2,C3,C4,C5 w3
+    class D1,D2,D3,D4,D5 w4
+```
+
+**The dotted arrows are the point.** Solid arrows are "this comes next". Dotted arrows are the lessons
+that keep reappearing in new places:
+
+| Idea | First met | Comes back as |
+| --- | --- | --- |
+| NULL is unknown, not zero | W1 D2 | `count(*)` vs `count(col)`, the `left join` + `where` trap, `None + 1`, pandas `dropna=False` |
+| A missing row is not a zero | W1 D4 | Gap-filling a time series, Morningside's card showing 0 |
+| Filter as close to the data as possible | W1 D2 | `where` before `having`, server-side API params, `order=` in a URL, not sorting in JavaScript |
+| Never fabricate a value | W1 D1 | `nullif`, nullable columns, `per_room = None`, the suppression rule |
+| Reconcile the parts to the whole | W1 D2 | The `clean_all` assert, rows seen vs rows upserted |
+
+### 2. The stack: how a number reaches a visitor
+
+Four lanes. Solid arrows run; the dashed one is the part Cove has not switched on. The key boundary is
+the one that matters most, and it is marked.
+
+```mermaid
+graph LR
+    subgraph OUT["Outside"]
+        RC["RentCast API<br/><i>secret key<br/>~50 req/month</i>"]
+    end
+
+    subgraph LAPTOP["Your laptop &middot; week 3"]
+        LD["load_listings.py<br/><i>page, clean, upsert</i>"]
+        MT["update_meta.py<br/>build_sitemap.py<br/><i>week 4</i>"]
+    end
+
+    subgraph PG["Postgres &middot; weeks 1, 2"]
+        T1[("rental_listings<br/><i>400 rows</i>")]
+        T2[("neighborhoods<br/><i>12 rows</i>")]
+        T3[("rentcast_pulls<br/><i>the log</i>")]
+        V1{{"homes_for_rent<br/><i>Active only, per_room</i>"}}
+        V2{{"neighborhood_stats<br/><i>counts and medians</i>"}}
+    end
+
+    subgraph BROWSER["The visitor's browser &middot; week 4"]
+        PR["PostgREST<br/><i>publishable key</i>"]
+        UI["Neighborhood cards<br/><i>12 cards, 4 states</i>"]
+        GS["Google<br/><i>crawl, index, rank</i>"]
+    end
+
+    RC -->|"GET, paged"| LD
+    LD -->|"on conflict<br/>do update"| T1
+    LD -->|"one row<br/>per pull"| T3
+    T1 --> V1
+    T2 --> V1
+    V1 --> V2
+    T2 --> V2
+    V2 -->|"select, order,<br/>row-level security"| PR
+    PR --> UI
+    MT -->|"title, canonical,<br/>sitemap"| GS
+    UI -.->|"client-rendered:<br/>may not be indexed"| GS
+    T3 -.->|"RLS: reads as<br/>empty via the<br/>public key"| PR
+
+    classDef danger fill:#FFF,stroke:#9A6A12,stroke-width:2.5px,color:#1F2A40
+    classDef store fill:#E6EEFD,stroke:#1F2A40,stroke-width:1.5px,color:#1F2A40
+    classDef derived fill:#DCE6FB,stroke:#1F2A40,stroke-width:1.5px,color:#1F2A40
+    class RC danger
+    class T1,T2,T3 store
+    class V1,V2 derived
+```
+
+**The boundary to remember:** the RentCast key never leaves your laptop, because it is a billing
+credential. The Supabase **publishable** key goes to the browser, because row-level security decides
+what it can read. Getting that backwards is an incident, not a bug.
+
+**The dashed arrow to the right** is week 4's honest finding: the cards are rendered by JavaScript, so
+Google may never index them. Saying so, with evidence from Search Console, is the deliverable.
+
+### 3. The daily loop
+
+The same 6 hours of structure every day, which is what makes 20 lessons survivable.
+
+```mermaid
+graph TD
+    START(["Morning"]) --> CARD["Drag the card<br/>to In progress<br/><i>never more than 1</i>"]
+    CARD --> BR["Create a branch<br/><i>w2d4-indexes</i>"]
+    BR --> GH{"Week 1?"}
+    GH -->|yes| GHB["GitHub block<br/><i>12 to 15 min</i>"]
+    GH -->|no| WHY
+    GHB --> WHY["Why this matters at Cove<br/><i>the real question</i>"]
+    WHY --> CON["Concepts<br/><i>every idea from zero,<br/>output printed</i>"]
+    CON --> WALK["Walk through<br/><i>predict, then run</i>"]
+    WALK --> TURN["Your turn<br/><i>7 to 10 exercises,<br/>each with its answer</i>"]
+    TURN --> STUCK{"Stuck<br/>15 min?"}
+    STUCK -->|yes| BLOCK["Card to Blocked<br/>+ a comment saying<br/>what you tried"]
+    BLOCK --> TURN
+    STUCK -->|no| CHECK["Check yourself<br/><i>solutions, mistakes table,<br/>gotcha review</i>"]
+    CHECK --> ART["Update an artifact<br/><i>or write 'nothing<br/>changed today'</i>"]
+    ART --> PR2["Push, PR with<br/>Closes #n, merge"]
+    PR2 --> LOG["3 lines in log.md<br/>+ Confidence + Actual"]
+    LOG --> DONE(["Card to Done"])
+
+    classDef hot fill:#E6EEFD,stroke:#1F2A40,stroke-width:2px,color:#1F2A40
+    classDef warn fill:#FFF,stroke:#9A6A12,stroke-width:2px,color:#1F2A40
+    class CON,TURN hot
+    class BLOCK warn
+```
+
+**`Confidence` is the field that matters.** On Friday, filter the board for `Shaky` and you have next
+week's warm-up, generated for free.
+
+---
+
 ## The itinerary
 
 Each row is one 3 hour lesson. Click any day to read it, including before you start.
