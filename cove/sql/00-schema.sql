@@ -10,7 +10,7 @@ drop table if exists public.rentcast_pulls;
 drop table if exists public.rental_listings;
 drop table if exists public.neighborhoods;
 
--- The 11 neighborhoods Cove maps editorially. Everything else is untagged.
+-- The neighborhoods Cove maps editorially. Everything else is untagged.
 -- This is the table you will JOIN against all through week 1.
 create table public.neighborhoods (
     slug            text primary key,

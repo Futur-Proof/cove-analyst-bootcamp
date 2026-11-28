@@ -29,7 +29,7 @@ address, owner, agent or listing is in this data. You cannot leak anything by sh
 | Order | File | What it does |
 | --- | --- | --- |
 | 1 | `00-schema.sql` | Creates 4 tables with their types and constraints |
-| 2 | `01-seed.sql` | Inserts 11 neighborhoods, 400 listings, 3 pull-log rows, 260 quiz rows |
+| 2 | `01-seed.sql` | Inserts 12 neighborhoods, 400 listings, 3 pull-log rows, 260 quiz rows |
 | 3 | `02-views.sql` | Creates `homes_for_rent` and `neighborhood_stats` |
 | 4 | `03-indexes.sql` | Creates 7 indexes |
 | 5 | `04-roles-and-rls.sql` | Turns on row-level security and the public read policy |
@@ -108,7 +108,7 @@ Every exercise answer is identical in both copies.
 
 | Table | Rows | One row is |
 | --- | --- | --- |
-| `neighborhoods` | 11 | A Cove-mapped neighborhood with editorial 0 to 100 scores |
+| `neighborhoods` | 12 | A Cove-mapped neighborhood with editorial 0 to 100 scores. 11 have listings, Morningside has none, on purpose |
 | `rental_listings` | 400 | A whole home for rent, keyed by its RentCast listing ID |
 | `rentcast_pulls` | 3 | One RentCast pull, with how many requests it burned |
 | `quiz_responses` | 260 | One quiz or finder submission, finished or abandoned |
@@ -116,7 +116,7 @@ Every exercise answer is identical in both copies.
 | View | Rows | Covers |
 | --- | --- | --- |
 | `homes_for_rent` | 364 | Active listings only, public columns, `per_room` derived |
-| `neighborhood_stats` | 11 | Counts and medians per mapped neighborhood, **tagged homes only** |
+| `neighborhood_stats` | 12 | Counts and medians per mapped neighborhood, **tagged homes only**. Morningside shows 0 homes |
 
 **The number you must never forget:** 117 of 400 listings carry a neighborhood tag. 283 do not,
 because they sit outside the 11 mapped neighborhoods. Production has the same shape, worse: 1,201

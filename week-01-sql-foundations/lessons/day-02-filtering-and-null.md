@@ -33,6 +33,72 @@ Today is about being the person who notices all 6 of those choices before answer
 
 ---
 
+## GitHub block: branches
+
+**12 minutes.** Day 1 was repos and commits. Today is the one idea that makes the rest make sense.
+
+### A branch is a parallel copy you can abandon
+
+Right now every commit you make lands on a branch called **`main`**. `main` is where the real,
+working version of a project lives. Nothing technically stops you working directly on it, and for a
+solo course you could. Here is why you will not.
+
+A **branch** is a parallel line of commits. You start one, you make a mess, and `main` is untouched
+the whole time. If the afternoon goes badly you delete the branch and nothing is lost. If it goes
+well you merge it into `main`.
+
+For this course, the real payoffs are:
+
+1. **One clean diff per day.** A branch called `w1d2-filtering` contains exactly what you did on day
+   2, so you can see your own work as a single reviewable change.
+2. **Abandoning is free.** When exercise 5 goes sideways, you throw the branch away rather than
+   unpicking commits.
+3. **It is how every team on earth works**, so it stops being a thing you have to learn later under
+   pressure.
+
+### Do this now
+
+1. Look at the **bottom-left corner** of the VS Code window. It shows `main`. That is your current
+   branch, and it is the single most useful indicator in the whole window. Get into the habit of
+   glancing at it.
+2. Click it. A menu opens at the top. Choose **Create new branch**.
+3. Name it `w1d2-filtering` and press Enter.
+4. Look at the bottom-left again. It now says `w1d2-filtering`. You are on your own branch.
+5. Do today's exercises. Commit as you go, 2 or 3 times, exactly as you did yesterday.
+
+### What a branch is not
+
+- **It is not a copy of the folder.** There is one folder. Switching branches changes the contents of
+  the files in place. This is unnerving the first time and completely safe.
+- **It is not a backup.** It lives only on your machine until you push.
+- **It does not isolate your database.** Your Supabase data is the same no matter which branch you
+  are on. Branches version *files*, nothing else.
+
+### Switching branches, and the one rule
+
+To switch: click the branch name, pick another one.
+
+**The rule: commit before you switch.** If you have uncommitted changes, git will either carry them
+across (confusing) or refuse (annoying). Commit first, every time, and the problem does not exist.
+
+### Naming
+
+`w<week>d<day>-<short-slug>`. All lowercase, hyphens not spaces.
+
+`w1d2-filtering`, `w2d4-indexes`, `w4d3-seo-metadata`.
+
+### Gotchas
+
+1. **Lost your changes? Check the branch name, bottom-left.** 9 times out of 10 you are on a different
+   branch than you think. The work is not gone, it is on the other one.
+2. **A branch created from `main` carries everything `main` had at that moment.** Create your day 2
+   branch from `main`, not from your day 1 branch, or day 2's PR will include day 1's work again.
+3. **Deleting a branch after merging is correct, not destructive.** The commits live on in `main`.
+4. **`main` on your fork and `main` on the course repo are different branches on different repos.**
+   They start identical and drift apart as you work.
+
+---
+
 ## 0:10 to 1:00, Concepts
 
 ### `where` filters rows, one at a time

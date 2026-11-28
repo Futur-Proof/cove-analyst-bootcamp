@@ -18,7 +18,11 @@ insert into public.neighborhoods (slug, name, walk_score, nightlife, quiet, valu
   ('key-biscayne',  'Key Biscayne',  44, 22, 92, 18, false, 'An island with a causeway toll. Expensive, calm, car dependent.'),
   ('south-miami',   'South Miami',   70, 38, 80, 62, false, 'Hospital adjacent, family houses, easy for shift workers.'),
   ('aventura',      'Aventura',      62, 40, 72, 55, true,  'North county, mall anchored, lots of 3 and 4 bedroom houses.'),
-  ('kendall',       'Kendall',       48, 30, 84, 88, false, 'Suburban, the largest supply of big houses and the lowest price per room.');
+  ('kendall',       'Kendall',       48, 30, 84, 88, false, 'Suburban, the largest supply of big houses and the lowest price per room.'),
+  -- Newly mapped, no listings tagged to it yet. This row is deliberate: it is
+  -- the only way to learn what a LEFT JOIN is for, and it is realistic. A
+  -- neighborhood gets added to the map before supply shows up in it.
+  ('morningside',   'Morningside',   64, 34, 86, 58, false, 'Just mapped. Historic houses off Biscayne, no listings tagged to it yet.');
 
 -- 400 listings. ~30% carry a Cove neighborhood tag, mirroring production where
 -- 1,201 of 7,199 are tagged and 5,998 are not.
@@ -168,7 +172,8 @@ from (
 
 commit;
 
--- Sanity check. Expect 11 neighborhoods, 400 listings, 3 pulls, 260 responses.
+-- Sanity check. Expect 12 neighborhoods, 400 listings, 3 pulls, 260 responses.
+-- 11 of the 12 neighborhoods have listings. Morningside has none, on purpose.
 select 'neighborhoods' as t, count(*) from public.neighborhoods
 union all select 'rental_listings', count(*) from public.rental_listings
 union all select 'rentcast_pulls', count(*) from public.rentcast_pulls

@@ -27,6 +27,116 @@ there is a choice. Noticing the choice and naming it is the job.
 
 ---
 
+## GitHub block: your repo and your first commit
+
+**15 minutes, inside today's 3 hours.** Take it at the start, before the Concepts block. Every lesson
+this week has one of these, building up to a workflow you will use for the rest of your career.
+
+GitHub is confusing for exactly one reason: it has 4 ideas stacked on top of each other and tutorials
+teach them all at once. Today you learn 2 of them and nothing else.
+
+### Idea 1: a repository is a folder with a memory
+
+A **repository** (everyone says "repo") is a project folder where every version of every file is
+recorded. Not "the last save". Every save, forever, with a note saying why.
+
+That is the entire point. In Excel the way you protect yourself is `forecast_v3_FINAL_jr.xlsx`. In a
+repo there is one file, `forecast.sql`, and the history is kept for you, with who changed what, when,
+and why.
+
+You already have 2 repos:
+
+| Repo | Where | What it is |
+| --- | --- | --- |
+| `Futur-Proof/cove-analyst-bootcamp` | On github.com | The course. You can read it, you cannot change it |
+| Your fork | On github.com, under your username | Your copy. Your work goes here |
+| Your clone | On your computer, open in VS Code | The same files, on your disk |
+
+A **fork** is your own copy of someone else's repo. A **clone** is a copy on your machine. You made
+both during setup.
+
+### Do this now: look around on github.com
+
+1. Open your fork. Its address is `github.com/<your-username>/cove-analyst-bootcamp`.
+2. The front page shows the file list, and under it the README is displayed automatically. **That is
+   what a README is for:** it is the page a stranger sees first, so it has to say what the project is
+   and where to go.
+3. Click into `cove/sql/` and then `00-schema.sql`. You are reading the file you ran yesterday.
+4. **Click on line number 49.** The line highlights and the address bar gains `#L49`. That URL now
+   points at that exact line. This is why the course writes things like
+   `cove/sql/00-schema.sql:49`: it is an address you can share.
+5. Click **Blame**, above the file. Every line now shows the commit that last touched it. On a real
+   codebase this answers "why on earth is this here" faster than asking anyone.
+6. Press the `t` key on the repo front page and type `day-02`. That is file search, and it is faster
+   than clicking through folders. Press `/` instead to search inside the files.
+
+### Idea 2: a commit is a save point with a reason
+
+Saving a file (`Cmd/Ctrl+S`) writes it to your disk. That is not a commit. A **commit** records the
+change in the repo's history with a message.
+
+Why bother, on a solo course? Three reasons, all of which you will feel this week:
+
+1. You can get back to any previous state, exactly.
+2. You can see what you changed today versus yesterday, line by line.
+3. The message is a diary of your reasoning, and week 4 asks you to read it back.
+
+### Do this now: make your first commit
+
+1. In VS Code, open `my-answers/log.md`. It does not exist yet, so create it: right-click in the file
+   explorer, **New File**, name it `my-answers/log.md`.
+2. Write today's 3 lines in it:
+
+```
+## Week 1 Day 1, <today's date>
+Learned: a table has no row order, and price / bedrooms truncates.
+Got stuck on: nothing yet.
+Still fuzzy: why select runs almost last.
+```
+
+3. Save it (`Cmd/Ctrl+S`).
+4. Click the **Source Control** icon in the left bar. It is the one that looks like a branch splitting.
+   You will see `log.md` under **Changes**, and a `1` badge on the icon. **That badge is not an
+   error.** It is a count of files you have changed.
+5. Hover over `log.md` and click the **+**. It moves up to **Staged Changes**. **Staging** means "this
+   one goes in the next commit". You stage because you often change 5 files and only want to record 3.
+6. In the message box at the top, type:
+
+```
+w1d1: log for day 1, reading a table
+```
+
+7. Click **Commit**.
+
+That is it. The change is now in your repo's history on your machine. Notice what has **not**
+happened: nothing on github.com has changed yet. A commit is local. Pushing is day 3.
+
+### The commit message rule
+
+Write it for a stranger, because the stranger is you in 3 weeks.
+
+| Bad | Why | Good |
+| --- | --- | --- |
+| `updates` | Says nothing | `w1d1: exercises 1 to 7, per_room cast` |
+| `fix` | Fix what | `w1d2: fixed the <> vs is distinct from count` |
+| `asdf` | You will see this at 11pm on a deadline | anything else |
+
+Format used throughout this course: `w<week>d<day>: what changed, and anything notable`.
+
+### Gotchas
+
+1. **Saving is not committing.** `Cmd+S` is your disk. Commit is the repo.
+2. **Committing is not pushing.** Day 3.
+3. **Never commit `.env`.** It is already in `.gitignore`, which is a list of files git must ignore.
+   Open `.gitignore` and read it now, so you know what is protected.
+4. **If a file you expect is not in Source Control**, it is probably matched by `.gitignore`. That is
+   usually deliberate. `my-answers/` is ignored on purpose, so your log stays private to your clone.
+   If you want it committed, remove that line from `.gitignore` and say so in the commit message.
+
+Full reference, when you want it: [GitHub foundations](../../docs/12-github-foundations.md).
+
+---
+
 ## 0:10 to 1:00, Concepts
 
 ### A table is not a spreadsheet
@@ -74,7 +184,7 @@ from here is the SQL editor.
 | Table | Rows | One row is |
 | --- | --- | --- |
 | `rental_listings` | 400 | A whole home for rent, from RentCast |
-| `neighborhoods` | 11 | A Cove-mapped neighborhood with editorial scores |
+| `neighborhoods` | 12 | A Cove-mapped neighborhood with editorial scores |
 | `rentcast_pulls` | 3 | One pull from the RentCast API, and how much quota it burned |
 | `quiz_responses` | 260 | One quiz submission, finished or abandoned |
 
@@ -84,7 +194,7 @@ behaves like a table.
 | View | Rows | What it is |
 | --- | --- | --- |
 | `homes_for_rent` | 364 | Active listings only, public columns only |
-| `neighborhood_stats` | 11 | Counts and medians per neighborhood |
+| `neighborhood_stats` | 12 | Counts and medians per neighborhood |
 
 ### `select` and `from`, the 2 words you cannot avoid
 

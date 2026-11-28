@@ -21,6 +21,71 @@ field into the right box.
 
 ---
 
+## GitHub block: push, and what `origin` means
+
+**12 minutes.** You have commits. They are all still on your laptop.
+
+### Local and remote
+
+A **remote** is a copy of your repo that lives somewhere else. Yours has one, nicknamed **`origin`**,
+and it is your fork on github.com. The nickname is a convention, nothing more: `origin` means "the
+place I cloned from".
+
+| Action | Direction | Button in VS Code |
+| --- | --- | --- |
+| **Push** | Your commits go up to `origin` | **Publish Branch**, or the sync arrows |
+| **Pull** | Commits from `origin` come down to you | The same sync arrows |
+
+**Until you push, your work exists in exactly one place.** A spilled coffee loses it. Push at the end
+of every lesson, minimum.
+
+### Do this now
+
+1. Make sure today's commits are made (Source Control panel, nothing left under Changes).
+2. In the Source Control panel, click **Publish Branch**. If the branch has been pushed before, the
+   button is a circular pair of arrows at the bottom-left instead, next to the branch name.
+3. Open your fork on github.com. At the top you will see a yellow banner naming your branch, with a
+   **Compare and pull request** button. Do not click it yet, that is tomorrow.
+4. Click the **branch dropdown** on the file list (it says `main`) and switch to `w1d3-group-by`. The
+   files change. You are now reading your own work on github.com.
+5. Click **Commits** on the right of the file list. Every commit you made today, with its message, in
+   order. Click one. You get the **diff**: red lines removed, green lines added.
+
+Read that diff properly. It is the first time you see your own work the way a reviewer sees it, and
+it is why commit messages and small commits matter: a 40 line diff with a clear message is reviewable
+in a minute, a 900 line diff with the message "updates" is not reviewable at all.
+
+### Ahead, behind, and the arrows
+
+Next to the branch name at the bottom-left, VS Code shows numbers:
+
+- **`1 ↑`** means 1 commit of yours is not yet on GitHub. Push.
+- **`3 ↓`** means GitHub has 3 commits you do not have. Pull.
+- **Both** means you and someone else have both moved. Pull first, then push.
+
+These are counts of **commits**, not minutes or files.
+
+### Keeping your fork up to date with the course
+
+The course repo will gain content. Your fork does not notice.
+
+1. On your fork's front page, GitHub shows **Sync fork** when you are behind the original.
+2. Click it, then **Update branch**.
+3. In VS Code, switch to `main` and click the sync arrows to bring it down.
+
+Do that at the start of each week.
+
+### Gotchas
+
+1. **"Push rejected" means someone else pushed first.** Pull, then push. Never force push.
+2. **Pushing a branch does not merge it.** `main` is unchanged until a pull request is merged.
+3. **A pushed secret is a leaked secret.** Removing it in a later commit does not remove it from
+   history. If it happens, say so and rotate the key. Do not quietly delete it.
+4. **Push often. There is no cost.** The habit of pushing only "when it is finished" is how people
+   lose a day's work.
+
+---
+
 ## 0:10 to 1:00, Concepts
 
 ### An aggregate collapses many rows into one number
