@@ -47,9 +47,9 @@ order you actually need it, and the full reference is
 
 ## The plan and the business case
 
-**[Open the plan page](docs/plan/index.html)** — the whole 4 weeks and the Cove business on one page,
-in Cove's own brand system. Read it before day 1 so you know what you are building and why anyone
-cares.
+**[Open the plan page](https://futur-proof.github.io/cove-analyst-bootcamp/plan/)** — the whole 4 weeks
+and the Cove business on one page, in Cove's own brand system. Read it before day 1 so you know what
+you are building and why anyone cares. (Source: [`docs/plan/index.html`](docs/plan/index.html).)
 
 ---
 
